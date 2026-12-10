@@ -1,0 +1,33 @@
+# Term-by-term checks
+
+- **BERT:** Google language understanding system; improve clarity and intent satisfaction, not a BERT score.
+- **RankBrain:** Google system relating words to concepts; test useful answers rather than reverse engineering it.
+- **Neural matching:** Concept matching between queries and pages; cover actual user need.
+- **MUM:** Google AI system with specific applications; do not claim universal direct optimization.
+- **Passage ranking:** Google system identifying relevant sections; write self-contained useful sections.
+- **PageRank:** Google link-analysis system; no public internal score; inspect relevant links.
+- **Freshness systems:** Some queries benefit from recency; update only when facts change.
+- **Original content systems:** Distinguish original reporting, evidence and analysis from rephrasing.
+- **Reviews system:** Check firsthand evidence, comparisons and useful evaluations where relevant.
+- **SpamBrain:** Google spam detection; audit policy violations, not evasion tactics.
+- **Deduplication systems:** Search may avoid showing redundant results; inspect variants and canonicals.
+- **Exact match domain system:** Domain keyword alone is not a ranking guarantee; assess usefulness.
+- **Helpful content system:** Historical standalone system incorporated into core ranking systems; use current guidance.
+- **Panda:** Historical ranking system; study quality issues, not a separate current recovery score.
+- **Penguin:** Historical link spam system; review link practices, not outdated recovery recipes.
+- **Hummingbird:** Historical ranking change; use current intent and relevance guidance.
+- **Core updates:** Compare confirmed rollout dates and segmented performance; do not infer causality from timing alone.
+- **Spam updates:** Check official status and policy exposure; preserve evidence.
+- **E-E-A-T:** Experience, expertise, authoritativeness and trust; editorial quality framework, not a single ranking factor or score.
+- **YMYL:** Topics affecting health, finances, safety or societal welfare; insist on reliable expert sources and review.
+- **Quality raters:** Human evaluations of search quality; their ratings do not directly rank a page.
+- **Who How Why:** Document real authorship, production method and user-focused purpose.
+- **Domain authority (DA):** Moz proprietary metric; label provider, never equate to Google authority.
+- **Domain rating (DR):** Ahrefs proprietary metric; label provider, never equate to Google authority.
+- **E-E-A-T score:** No official single score; use documented editorial review findings instead.
+- **Dwell time:** Analytics concept; not a confirmed direct Google ranking lever.
+- **Pogo sticking:** Returning to results; do not infer a direct ranking factor from behavior.
+- **Keyword density:** Descriptive frequency only; no fixed ideal Google percentage.
+- **Meta keywords:** Not used for Google web ranking; no optimization target.
+- **Sandbox effect:** Unverified general theory about new websites; diagnose evidence rather than assume.
+- **Social signals:** Social activity can aid discovery; do not assert likes directly rank Google pages.

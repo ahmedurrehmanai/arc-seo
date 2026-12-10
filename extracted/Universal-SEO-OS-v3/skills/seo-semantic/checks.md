@@ -1,0 +1,39 @@
+# Term-by-term checks
+
+- **Semantic SEO:** Cover meanings and relationships, not repeated exact phrases; map query to entities, attributes and user tasks.
+- **NLP:** Natural language processing; inspect ambiguous language, entities and context; do not claim a Google NLP score.
+- **LSI keywords:** Historical latent semantic indexing is an information retrieval technique, not a verified Google keyword optimization method; use genuinely related concepts instead.
+- **LSA:** Latent semantic analysis; optional corpus exploration, not a ranking signal.
+- **TF-IDF:** Corpus-relative term weighting; calculate on comparable texts; not a Google target.
+- **BM25:** Lexical retrieval model; use only as an internal retrieval benchmark, not a Google formula.
+- **Embeddings:** Vector representations of text; record model and version if used; validate nearest neighbors manually.
+- **Cosine similarity:** Vector similarity measure; use to suggest near topics or duplicates, not as rank score.
+- **NER:** Named entity recognition; annotate people, places, products and organizations; verify ambiguous mentions.
+- **Entity disambiguation:** Distinguish same-name entities using context and authoritative sources.
+- **Entity salience:** Assess which entities matter to the task; avoid pretending a vendor salience score is Google ranking data.
+- **Entity attributes:** Map verified properties to entities and user questions.
+- **Entity relationships:** Build subject-predicate-object triples supported by sources.
+- **Knowledge graph:** Structured representation of entities and relationships; check accurate identity references.
+- **Knowledge panel:** Search feature about an entity; record actual displayed result; no guaranteed creation.
+- **Co-occurrence:** Terms appearing together in corpus; investigate context rather than stuffing.
+- **Synonyms:** Different words with comparable meaning; choose natural local vocabulary.
+- **Hyponyms and hypernyms:** Specific and broad concepts; map category hierarchy.
+- **N-grams:** Sequences of tokens; inspect recurring phrases without forcing density.
+- **Lemmatization:** Normalize inflected forms using language-aware method if available; preserve original query.
+- **Stemming:** Approximate root normalization; validate multilingual errors.
+- **Word sense disambiguation:** Resolve meaning based on context and audience.
+- **Semantic triples:** Evidence-backed subject, relation, object; produce entity relationship table.
+- **Semantic distance:** Model-dependent closeness of concepts; use for exploration only.
+- **Query reformulation:** Alternate expression of the same information need; compare actual results.
+- **Contextual relevance:** Compare the answer with the underlying user need, not only matching words.
+- **Passage relevance:** Review whether each section answers a coherent question independently.
+- **Information gain:** Editorial heuristic for unique useful evidence; do not claim access to a Google score.
+- **Topical authority:** Industry concept of sustained useful topic coverage; not a universal measurable Google score.
+- **Topical map:** Hierarchy of user tasks and related subjects; assign unique page owners.
+- **Topic clusters:** Group pages by intent and subject; link useful supporting resources.
+- **Pillar page:** Broad useful hub with supporting pages; avoid generic filler.
+- **Content silo:** Logical category grouping; allow valuable cross-links.
+- **Semantic HTML:** Use meaningful landmarks, heading hierarchy and native HTML elements.
+- **Primary and secondary entities:** Define main subject and relevant supporting entities with evidence.
+- **Lexical gap:** Terms present in relevant comparison documents but missing in draft; manually validate value.
+- **Semantic gap:** Missing user task or concept, not merely missing exact words.

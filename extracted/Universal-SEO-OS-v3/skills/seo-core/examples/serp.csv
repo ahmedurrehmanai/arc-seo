@@ -1,0 +1,5 @@
+query,url,locale,device,engine,date
+running shoes,https://example.com/a,en-US,mobile,example,2026-12-10
+running shoes,https://example.com/b,en-US,mobile,example,2026-12-10
+buy running shoes,https://example.com/a,en-US,mobile,example,2026-12-10
+buy running shoes,https://example.com/c,en-US,mobile,example,2026-12-10

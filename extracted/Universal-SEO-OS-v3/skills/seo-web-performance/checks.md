@@ -1,0 +1,22 @@
+# Term-by-term checks
+
+- **LCP:** Largest Contentful Paint; inspect field p75 and element bottleneck.
+- **INP:** Interaction to Next Paint; inspect field p75 and interaction latency.
+- **CLS:** Cumulative Layout Shift; inspect field p75 and unstable elements.
+- **FID:** Historical metric replaced by INP as Core Web Vital; do not report as current CWV.
+- **TTFB:** Time to first byte; inspect server and network latency.
+- **FCP:** First Contentful Paint; compare lab and field measurements appropriately.
+- **TBT:** Total Blocking Time lab diagnostic; not equivalent to field INP.
+- **CrUX:** Chrome User Experience Report field dataset; note coverage and aggregation window.
+- **Lighthouse:** Lab audit; record device, version, run variation and limitations.
+- **Render blocking resources:** Inspect critical CSS and scripts using waterfall evidence.
+- **Lazy loading:** Load offscreen assets efficiently; keep critical content discoverable.
+- **Responsive images:** Use srcset/sizes and dimensions appropriately; test network payload.
+- **CDN and caching:** Inspect cache headers and delivery latency, not presumed rankings.
+- **Minification and compression:** Measure transferred bytes and runtime effects before/after.
+- **SSR CSR SSG ISR:** Determine actual rendering model and compare initial and rendered HTML.
+- **Hydration:** Check DOM, console errors and interaction availability after client boot.
+- **SPA routing:** Check crawlable links, unique paths, history navigation and correct status codes.
+- **Dynamic rendering:** Review current guidance; prefer sustainable rendering rather than bot-only variants.
+- **Semantic landmarks:** Inspect main/nav/header/footer and meaningful structure.
+- **Accessibility:** Check keyboard, labels, contrast and alt text; not a single SEO score.

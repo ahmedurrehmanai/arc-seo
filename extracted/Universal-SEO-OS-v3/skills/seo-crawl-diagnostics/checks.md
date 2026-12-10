@@ -1,0 +1,36 @@
+# Term-by-term checks
+
+- **Googlebot:** Verify real crawler IP using official method; do not trust user agent alone.
+- **Crawl budget:** Assess crawl demand and capacity on large/changing sites; not every small site needs optimization.
+- **Crawl depth:** Shortest internal path from seed; identify hard-to-discover pages.
+- **Orphan pages:** Inventory URLs with no observed inbound internal link; incomplete crawl cannot prove orphan status.
+- **Robots.txt:** Check crawler-specific access rules; not a reliable deindexing method.
+- **Meta robots:** Inspect noindex, nofollow, nosnippet and other supported directives in HTML.
+- **X-Robots-Tag:** Inspect response headers including non-HTML resources.
+- **XML sitemap:** Validate successful canonical indexable URLs and accurate lastmod where supplied.
+- **Sitemap index:** Inspect child maps and errors; verify scope and limits.
+- **Canonical URL:** Preferred representative URL; compare declared and selected canonical when available.
+- **Self-referencing canonical:** Check canonical points to valid preferred URL where appropriate.
+- **Canonical chain:** Trace targets and detect conflicting or looping declarations.
+- **301 and 308:** Permanent redirect signals; verify destination and intent.
+- **302 and 307:** Temporary redirects; verify duration and expected canonical behavior.
+- **404 and 410:** Missing resources; distinguish genuinely removed URLs from broken internal links.
+- **Soft 404:** Successful status with missing/empty content; verify Search Console and content.
+- **5xx and 429:** Server failures and rate limits; examine recurrence and crawl impact.
+- **Redirect chain and loop:** Trace redirects; shorten chains and eliminate loops after review.
+- **Broken links:** Verify target status before recommending replacement.
+- **Indexability:** Technical eligibility; not proof of actual indexing.
+- **Discovered currently not indexed:** Investigate discovery, capacity and URL quality using inspection evidence.
+- **Crawled currently not indexed:** Investigate content, duplication and index selection; no guaranteed indexing.
+- **Faceted navigation:** Control filter combinations and indexable facets based on demand and crawl cost.
+- **Pagination:** Provide crawlable component URLs and links; avoid canonicalizing all pages indiscriminately.
+- **Infinite scroll:** Ensure discoverable paginated equivalents and stable URLs.
+- **URL parameters:** Classify tracking, sorting, filtering and session parameters before normalization.
+- **Crawl traps:** Detect unbounded calendars, filters or looping URLs; limit crawler scope.
+- **HTTPS and mixed content:** Verify secure canonical origin and resource failures.
+- **Mobile-first indexing:** Compare mobile content, metadata and resource accessibility with desktop.
+- **Indexing API:** Check current official limited eligible content types; not general submission API.
+- **IndexNow:** Use supported engines and authorized submission only; no Google indexing guarantee.
+- **Hreflang:** Check valid language/region codes, reciprocal links and canonical consistency.
+- **x-default:** Review appropriate fallback language selector or default destination.
+- **Log files:** Analyze verified bot visits, status patterns and crawl distribution.

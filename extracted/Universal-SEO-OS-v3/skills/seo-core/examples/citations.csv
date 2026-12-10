@@ -1,0 +1,3 @@
+engine,model,prompt,locale,date,mentioned,cited,cited_url
+example,example,What is an example?,en-US,2026-12-10,yes,yes,https://example.com/
+example,example,What is an example?,en-US,2026-12-10,yes,no,

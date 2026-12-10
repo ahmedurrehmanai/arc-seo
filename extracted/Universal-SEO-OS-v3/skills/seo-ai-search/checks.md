@@ -1,0 +1,24 @@
+# Term-by-term checks
+
+- **GEO:** Generative engine optimization; improve evidence-rich content and measure observed citations.
+- **AEO:** Answer engine optimization; answer real questions clearly and accurately.
+- **AIO and AISO:** Industry labels for AI search optimization; define scope rather than treat as Google ranking signals.
+- **AI Overviews:** Google generative search feature; check current eligibility and performance reports.
+- **AI Mode:** Google conversational search feature; track eligible data and observed results separately.
+- **Query fan-out:** Related subqueries in AI retrieval; research user questions without inventing hidden queries.
+- **RAG:** Retrieval-augmented generation; understand source retrieval and grounding, not a ranking guarantee.
+- **LLMs:** Large language models; distinguish training, retrieval and displayed citations.
+- **LLM visibility:** Track sampled mention and citation rate by engine/model/prompt/date/locale.
+- **Citation share:** Define sampled cited responses and denominator; retain raw evidence.
+- **Prompt tracking:** Repeat consistent prompt sets with declared sampling limits.
+- **ChatGPT Search:** Review official crawler controls and observed cited URLs.
+- **Gemini and Copilot:** Track actual outputs and official platform guidance separately.
+- **Perplexity:** Observe source attribution and engine-specific crawler rules.
+- **GPTBot OAI-SearchBot:** Check distinct official bot roles and user agent controls before modifying robots.
+- **Google-Extended:** Review current product-specific control scope; not general Googlebot blocking.
+- **llms.txt:** Community proposal; no established universal ranking requirement.
+- **Answer extractability:** Editorial heuristic: concise answers with context and verifiable supporting detail.
+- **Voice search:** Research natural spoken queries; do not promise voice assistant placement.
+- **AI referral traffic:** Measure observable referrals with attribution caveats.
+- **Generative AI performance API:** Check Dec 9 2026 announcement, current parameters, property permissions and rollout before requests.
+- **Platform properties and property groups:** Check supported Search Console property types and report availability.

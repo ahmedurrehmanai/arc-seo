@@ -1,0 +1,31 @@
+# Term-by-term checks
+
+- **Title tag:** Unique descriptive HTML title for page task; no fixed Google character limit.
+- **Meta description:** Accurate page summary; may be rewritten; not direct ranking promise.
+- **H1 H2 H3:** Meaningful headings and reading hierarchy; no rigid ranking count rule.
+- **URL slug:** Stable descriptive path; avoid needless migrations.
+- **Search intent alignment:** Answer observed query need in suitable format.
+- **Content brief:** Record audience, intent, questions, sources, structure and unique value.
+- **Content inventory:** Catalog URL, topic, type, owner, dates, metrics and quality.
+- **Content decay:** Compare aligned periods, seasonality and query mix before refresh.
+- **Content pruning:** Evaluate consolidation, update, retention or removal case by case.
+- **Content freshness:** Update obsolete facts with genuine changes and appropriate dates.
+- **Thin content:** Insufficient useful information for task; no minimum word count rule.
+- **Duplicate content:** Identify identical content; not automatically a spam violation.
+- **Near-duplicate content:** Similarity flag requiring manual intent review.
+- **Readability:** Match reader language and skill; formula scores are optional heuristics.
+- **Original research:** Document method, source data and limitations.
+- **Fact checking:** Verify claims, figures, dates and citations against credible sources.
+- **Author bio:** Accurate real qualifications and relevant experience; never fabricate.
+- **Editorial policy:** Explain review, corrections and disclosure processes truthfully.
+- **AI content:** Use AI for assistance; review factuality, original value and user benefit.
+- **Scaled content abuse:** Mass generation intended to manipulate rankings; reject regardless of creation method.
+- **Content provenance:** Record draft inputs, author/editor, evidence and revision history.
+- **Plagiarism:** Compare against supplied references and investigate suspected copying; no guarantee of global originality.
+- **Content localization:** Adapt language, examples, units, conventions and needs to actual market.
+- **Alt text:** Describe informative image purpose; empty alt for decorative images as appropriate.
+- **Anchor text:** Use descriptive natural link text; avoid manipulative patterns.
+- **Outbound links:** Link credible supporting sources as useful to reader.
+- **FAQ content:** Answer genuine questions; separate visible content from rich-result eligibility.
+- **Content funnel:** Map awareness, consideration and action to user needs and metrics.
+- **Content calendar:** Prioritize verified gaps, dependencies and review dates.

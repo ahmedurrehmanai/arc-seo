@@ -1,0 +1,306 @@
+﻿skill,term,meaning_and_action
+seo-semantic,Semantic SEO,"Cover meanings and relationships, not repeated exact phrases; map query to entities, attributes and user tasks."
+seo-semantic,NLP,"Natural language processing; inspect ambiguous language, entities and context; do not claim a Google NLP score."
+seo-semantic,LSI keywords,"Historical latent semantic indexing is an information retrieval technique, not a verified Google keyword optimization method; use genuinely related concepts instead."
+seo-semantic,LSA,"Latent semantic analysis; optional corpus exploration, not a ranking signal."
+seo-semantic,TF-IDF,Corpus-relative term weighting; calculate on comparable texts; not a Google target.
+seo-semantic,BM25,"Lexical retrieval model; use only as an internal retrieval benchmark, not a Google formula."
+seo-semantic,Embeddings,Vector representations of text; record model and version if used; validate nearest neighbors manually.
+seo-semantic,Cosine similarity,"Vector similarity measure; use to suggest near topics or duplicates, not as rank score."
+seo-semantic,NER,"Named entity recognition; annotate people, places, products and organizations; verify ambiguous mentions."
+seo-semantic,Entity disambiguation,Distinguish same-name entities using context and authoritative sources.
+seo-semantic,Entity salience,Assess which entities matter to the task; avoid pretending a vendor salience score is Google ranking data.
+seo-semantic,Entity attributes,Map verified properties to entities and user questions.
+seo-semantic,Entity relationships,Build subject-predicate-object triples supported by sources.
+seo-semantic,Knowledge graph,Structured representation of entities and relationships; check accurate identity references.
+seo-semantic,Knowledge panel,Search feature about an entity; record actual displayed result; no guaranteed creation.
+seo-semantic,Co-occurrence,Terms appearing together in corpus; investigate context rather than stuffing.
+seo-semantic,Synonyms,Different words with comparable meaning; choose natural local vocabulary.
+seo-semantic,Hyponyms and hypernyms,Specific and broad concepts; map category hierarchy.
+seo-semantic,N-grams,Sequences of tokens; inspect recurring phrases without forcing density.
+seo-semantic,Lemmatization,Normalize inflected forms using language-aware method if available; preserve original query.
+seo-semantic,Stemming,Approximate root normalization; validate multilingual errors.
+seo-semantic,Word sense disambiguation,Resolve meaning based on context and audience.
+seo-semantic,Semantic triples,"Evidence-backed subject, relation, object; produce entity relationship table."
+seo-semantic,Semantic distance,Model-dependent closeness of concepts; use for exploration only.
+seo-semantic,Query reformulation,Alternate expression of the same information need; compare actual results.
+seo-semantic,Contextual relevance,"Compare the answer with the underlying user need, not only matching words."
+seo-semantic,Passage relevance,Review whether each section answers a coherent question independently.
+seo-semantic,Information gain,Editorial heuristic for unique useful evidence; do not claim access to a Google score.
+seo-semantic,Topical authority,Industry concept of sustained useful topic coverage; not a universal measurable Google score.
+seo-semantic,Topical map,Hierarchy of user tasks and related subjects; assign unique page owners.
+seo-semantic,Topic clusters,Group pages by intent and subject; link useful supporting resources.
+seo-semantic,Pillar page,Broad useful hub with supporting pages; avoid generic filler.
+seo-semantic,Content silo,Logical category grouping; allow valuable cross-links.
+seo-semantic,Semantic HTML,"Use meaningful landmarks, heading hierarchy and native HTML elements."
+seo-semantic,Primary and secondary entities,Define main subject and relevant supporting entities with evidence.
+seo-semantic,Lexical gap,Terms present in relevant comparison documents but missing in draft; manually validate value.
+seo-semantic,Semantic gap,"Missing user task or concept, not merely missing exact words."
+seo-ranking,BERT,"Google language understanding system; improve clarity and intent satisfaction, not a BERT score."
+seo-ranking,RankBrain,Google system relating words to concepts; test useful answers rather than reverse engineering it.
+seo-ranking,Neural matching,Concept matching between queries and pages; cover actual user need.
+seo-ranking,MUM,Google AI system with specific applications; do not claim universal direct optimization.
+seo-ranking,Passage ranking,Google system identifying relevant sections; write self-contained useful sections.
+seo-ranking,PageRank,Google link-analysis system; no public internal score; inspect relevant links.
+seo-ranking,Freshness systems,Some queries benefit from recency; update only when facts change.
+seo-ranking,Original content systems,"Distinguish original reporting, evidence and analysis from rephrasing."
+seo-ranking,Reviews system,"Check firsthand evidence, comparisons and useful evaluations where relevant."
+seo-ranking,SpamBrain,"Google spam detection; audit policy violations, not evasion tactics."
+seo-ranking,Deduplication systems,Search may avoid showing redundant results; inspect variants and canonicals.
+seo-ranking,Exact match domain system,Domain keyword alone is not a ranking guarantee; assess usefulness.
+seo-ranking,Helpful content system,Historical standalone system incorporated into core ranking systems; use current guidance.
+seo-ranking,Panda,"Historical ranking system; study quality issues, not a separate current recovery score."
+seo-ranking,Penguin,"Historical link spam system; review link practices, not outdated recovery recipes."
+seo-ranking,Hummingbird,Historical ranking change; use current intent and relevance guidance.
+seo-ranking,Core updates,Compare confirmed rollout dates and segmented performance; do not infer causality from timing alone.
+seo-ranking,Spam updates,Check official status and policy exposure; preserve evidence.
+seo-ranking,E-E-A-T,"Experience, expertise, authoritativeness and trust; editorial quality framework, not a single ranking factor or score."
+seo-ranking,YMYL,"Topics affecting health, finances, safety or societal welfare; insist on reliable expert sources and review."
+seo-ranking,Quality raters,Human evaluations of search quality; their ratings do not directly rank a page.
+seo-ranking,Who How Why,"Document real authorship, production method and user-focused purpose."
+seo-ranking,Domain authority (DA),"Moz proprietary metric; label provider, never equate to Google authority."
+seo-ranking,Domain rating (DR),"Ahrefs proprietary metric; label provider, never equate to Google authority."
+seo-ranking,E-E-A-T score,No official single score; use documented editorial review findings instead.
+seo-ranking,Dwell time,Analytics concept; not a confirmed direct Google ranking lever.
+seo-ranking,Pogo sticking,Returning to results; do not infer a direct ranking factor from behavior.
+seo-ranking,Keyword density,Descriptive frequency only; no fixed ideal Google percentage.
+seo-ranking,Meta keywords,Not used for Google web ranking; no optimization target.
+seo-ranking,Sandbox effect,Unverified general theory about new websites; diagnose evidence rather than assume.
+seo-ranking,Social signals,Social activity can aid discovery; do not assert likes directly rank Google pages.
+seo-keyword-intelligence,Seed keywords,"Start from real offerings, audience language and existing queries."
+seo-keyword-intelligence,Short-tail keywords,Broad query labels; inspect ambiguity and competition.
+seo-keyword-intelligence,Long-tail keywords,Specific or less common queries; validate individual intent and demand where available.
+seo-keyword-intelligence,Primary keyword,Representative query for page intent; no forced exact match repetition.
+seo-keyword-intelligence,Secondary keywords,"Supporting query variants and tasks, mapped without duplication."
+seo-keyword-intelligence,Branded and non-branded,Split queries with brand aliases; report uncertain classifications separately.
+seo-keyword-intelligence,Informational intent,User seeks knowledge; check current results and appropriate answer format.
+seo-keyword-intelligence,Navigational intent,User seeks specific destination; identify the entity.
+seo-keyword-intelligence,Commercial investigation,User compares choices; identify evaluation criteria and evidence.
+seo-keyword-intelligence,Transactional intent,User wants to act; check conversion path and relevant offer.
+seo-keyword-intelligence,Local intent,Geographically constrained task; inspect location-specific results.
+seo-keyword-intelligence,Mixed intent,Multiple task types in results; record distribution and uncertainty.
+seo-keyword-intelligence,Search volume,"Estimated searches for specified source, location and period; missing is not zero."
+seo-keyword-intelligence,Keyword difficulty,Provider-specific competitive estimate; preserve provider and date.
+seo-keyword-intelligence,CPC,"Paid ad cost per click; optional commercial proxy, not organic difficulty."
+seo-keyword-intelligence,Competition,Distinguish paid competition from organic SERP competition.
+seo-keyword-intelligence,Search trend,Time series; distinguish relative Google Trends interest from exact searches.
+seo-keyword-intelligence,Seasonality,Compare like-for-like date periods and known events.
+seo-keyword-intelligence,Zero-volume keywords,Provider estimate can be zero or missing; validate customer need independently.
+seo-keyword-intelligence,Keyword gap,Relevant queries covered by competitors but not target; use comparable source.
+seo-keyword-intelligence,Content gap,Unanswered audience tasks; validate usefulness before adding pages.
+seo-keyword-intelligence,Keyword clustering,Group by shared intent and SERP overlap; verify borderline groups.
+seo-keyword-intelligence,Keyword mapping,Assign primary URL or proposed page to each intent cluster.
+seo-keyword-intelligence,Keyword cannibalization,"Multiple URLs competing for same need; verify with query-page history, not duplicate keywords alone."
+seo-keyword-intelligence,Opportunity score,Transparent internal weighted prioritization; disclose inputs and missing values.
+seo-keyword-intelligence,Traffic potential,Scenario estimate based on query set and assumed CTR; not forecast fact.
+seo-keyword-intelligence,Autocomplete,Collect permitted suggestions with date and locale; not search volume.
+seo-keyword-intelligence,People Also Ask,Record actual related questions; no guarantee of appearance.
+seo-keyword-intelligence,Related searches,Collect query expansions when observed.
+seo-keyword-intelligence,Search modifiers,"Capture audience qualifiers such as price, location, comparison and use case."
+seo-keyword-intelligence,Search operators,"Use site:, quotes and other supported search filters for discovery; site: is not index count."
+seo-serp-features,SERP,"Search engine results page; capture query, engine, date, device and market."
+seo-serp-features,Organic results,Record URLs and displayed ranks separately from ads or other features.
+seo-serp-features,Featured snippet,"Extracted answer feature; observe actual appearance, no guaranteed placement."
+seo-serp-features,Rich result,Enhanced search presentation; validate supported markup and actual eligibility.
+seo-serp-features,Sitelinks,Automatically selected links; improve useful navigation without promising appearance.
+seo-serp-features,Local pack,Location-dependent business results; record geography and device.
+seo-serp-features,Image pack,Observe image result feature; optimize relevant original images.
+seo-serp-features,Video carousel,Observe video result format and suitable content.
+seo-serp-features,Top Stories,News feature; check publisher eligibility and actual appearance.
+seo-serp-features,Shopping results,Product result surfaces; distinguish paid and free listings.
+seo-serp-features,Zero-click search,Search session without outbound click; do not infer from impressions alone.
+seo-serp-features,SERP volatility,Changes between comparable snapshots; record sample limitations.
+seo-serp-features,SERP overlap,Intersection of result URLs between queries; use as clustering evidence.
+seo-serp-features,Share of voice,Define denominator and method; separate rank visibility from actual market share.
+seo-serp-features,Title link,Google-generated displayed title; compare source title with captured result.
+seo-serp-features,Snippet,Displayed summary can vary by query; compare with actual result.
+seo-content-quality,Title tag,Unique descriptive HTML title for page task; no fixed Google character limit.
+seo-content-quality,Meta description,Accurate page summary; may be rewritten; not direct ranking promise.
+seo-content-quality,H1 H2 H3,Meaningful headings and reading hierarchy; no rigid ranking count rule.
+seo-content-quality,URL slug,Stable descriptive path; avoid needless migrations.
+seo-content-quality,Search intent alignment,Answer observed query need in suitable format.
+seo-content-quality,Content brief,"Record audience, intent, questions, sources, structure and unique value."
+seo-content-quality,Content inventory,"Catalog URL, topic, type, owner, dates, metrics and quality."
+seo-content-quality,Content decay,"Compare aligned periods, seasonality and query mix before refresh."
+seo-content-quality,Content pruning,"Evaluate consolidation, update, retention or removal case by case."
+seo-content-quality,Content freshness,Update obsolete facts with genuine changes and appropriate dates.
+seo-content-quality,Thin content,Insufficient useful information for task; no minimum word count rule.
+seo-content-quality,Duplicate content,Identify identical content; not automatically a spam violation.
+seo-content-quality,Near-duplicate content,Similarity flag requiring manual intent review.
+seo-content-quality,Readability,Match reader language and skill; formula scores are optional heuristics.
+seo-content-quality,Original research,"Document method, source data and limitations."
+seo-content-quality,Fact checking,"Verify claims, figures, dates and citations against credible sources."
+seo-content-quality,Author bio,Accurate real qualifications and relevant experience; never fabricate.
+seo-content-quality,Editorial policy,"Explain review, corrections and disclosure processes truthfully."
+seo-content-quality,AI content,"Use AI for assistance; review factuality, original value and user benefit."
+seo-content-quality,Scaled content abuse,Mass generation intended to manipulate rankings; reject regardless of creation method.
+seo-content-quality,Content provenance,"Record draft inputs, author/editor, evidence and revision history."
+seo-content-quality,Plagiarism,Compare against supplied references and investigate suspected copying; no guarantee of global originality.
+seo-content-quality,Content localization,"Adapt language, examples, units, conventions and needs to actual market."
+seo-content-quality,Alt text,Describe informative image purpose; empty alt for decorative images as appropriate.
+seo-content-quality,Anchor text,Use descriptive natural link text; avoid manipulative patterns.
+seo-content-quality,Outbound links,Link credible supporting sources as useful to reader.
+seo-content-quality,FAQ content,Answer genuine questions; separate visible content from rich-result eligibility.
+seo-content-quality,Content funnel,"Map awareness, consideration and action to user needs and metrics."
+seo-content-quality,Content calendar,"Prioritize verified gaps, dependencies and review dates."
+seo-crawl-diagnostics,Googlebot,Verify real crawler IP using official method; do not trust user agent alone.
+seo-crawl-diagnostics,Crawl budget,Assess crawl demand and capacity on large/changing sites; not every small site needs optimization.
+seo-crawl-diagnostics,Crawl depth,Shortest internal path from seed; identify hard-to-discover pages.
+seo-crawl-diagnostics,Orphan pages,Inventory URLs with no observed inbound internal link; incomplete crawl cannot prove orphan status.
+seo-crawl-diagnostics,Robots.txt,Check crawler-specific access rules; not a reliable deindexing method.
+seo-crawl-diagnostics,Meta robots,"Inspect noindex, nofollow, nosnippet and other supported directives in HTML."
+seo-crawl-diagnostics,X-Robots-Tag,Inspect response headers including non-HTML resources.
+seo-crawl-diagnostics,XML sitemap,Validate successful canonical indexable URLs and accurate lastmod where supplied.
+seo-crawl-diagnostics,Sitemap index,Inspect child maps and errors; verify scope and limits.
+seo-crawl-diagnostics,Canonical URL,Preferred representative URL; compare declared and selected canonical when available.
+seo-crawl-diagnostics,Self-referencing canonical,Check canonical points to valid preferred URL where appropriate.
+seo-crawl-diagnostics,Canonical chain,Trace targets and detect conflicting or looping declarations.
+seo-crawl-diagnostics,301 and 308,Permanent redirect signals; verify destination and intent.
+seo-crawl-diagnostics,302 and 307,Temporary redirects; verify duration and expected canonical behavior.
+seo-crawl-diagnostics,404 and 410,Missing resources; distinguish genuinely removed URLs from broken internal links.
+seo-crawl-diagnostics,Soft 404,Successful status with missing/empty content; verify Search Console and content.
+seo-crawl-diagnostics,5xx and 429,Server failures and rate limits; examine recurrence and crawl impact.
+seo-crawl-diagnostics,Redirect chain and loop,Trace redirects; shorten chains and eliminate loops after review.
+seo-crawl-diagnostics,Broken links,Verify target status before recommending replacement.
+seo-crawl-diagnostics,Indexability,Technical eligibility; not proof of actual indexing.
+seo-crawl-diagnostics,Discovered currently not indexed,"Investigate discovery, capacity and URL quality using inspection evidence."
+seo-crawl-diagnostics,Crawled currently not indexed,"Investigate content, duplication and index selection; no guaranteed indexing."
+seo-crawl-diagnostics,Faceted navigation,Control filter combinations and indexable facets based on demand and crawl cost.
+seo-crawl-diagnostics,Pagination,Provide crawlable component URLs and links; avoid canonicalizing all pages indiscriminately.
+seo-crawl-diagnostics,Infinite scroll,Ensure discoverable paginated equivalents and stable URLs.
+seo-crawl-diagnostics,URL parameters,"Classify tracking, sorting, filtering and session parameters before normalization."
+seo-crawl-diagnostics,Crawl traps,"Detect unbounded calendars, filters or looping URLs; limit crawler scope."
+seo-crawl-diagnostics,HTTPS and mixed content,Verify secure canonical origin and resource failures.
+seo-crawl-diagnostics,Mobile-first indexing,"Compare mobile content, metadata and resource accessibility with desktop."
+seo-crawl-diagnostics,Indexing API,Check current official limited eligible content types; not general submission API.
+seo-crawl-diagnostics,IndexNow,Use supported engines and authorized submission only; no Google indexing guarantee.
+seo-crawl-diagnostics,Hreflang,"Check valid language/region codes, reciprocal links and canonical consistency."
+seo-crawl-diagnostics,x-default,Review appropriate fallback language selector or default destination.
+seo-crawl-diagnostics,Log files,"Analyze verified bot visits, status patterns and crawl distribution."
+seo-web-performance,LCP,Largest Contentful Paint; inspect field p75 and element bottleneck.
+seo-web-performance,INP,Interaction to Next Paint; inspect field p75 and interaction latency.
+seo-web-performance,CLS,Cumulative Layout Shift; inspect field p75 and unstable elements.
+seo-web-performance,FID,Historical metric replaced by INP as Core Web Vital; do not report as current CWV.
+seo-web-performance,TTFB,Time to first byte; inspect server and network latency.
+seo-web-performance,FCP,First Contentful Paint; compare lab and field measurements appropriately.
+seo-web-performance,TBT,Total Blocking Time lab diagnostic; not equivalent to field INP.
+seo-web-performance,CrUX,Chrome User Experience Report field dataset; note coverage and aggregation window.
+seo-web-performance,Lighthouse,"Lab audit; record device, version, run variation and limitations."
+seo-web-performance,Render blocking resources,Inspect critical CSS and scripts using waterfall evidence.
+seo-web-performance,Lazy loading,Load offscreen assets efficiently; keep critical content discoverable.
+seo-web-performance,Responsive images,Use srcset/sizes and dimensions appropriately; test network payload.
+seo-web-performance,CDN and caching,"Inspect cache headers and delivery latency, not presumed rankings."
+seo-web-performance,Minification and compression,Measure transferred bytes and runtime effects before/after.
+seo-web-performance,SSR CSR SSG ISR,Determine actual rendering model and compare initial and rendered HTML.
+seo-web-performance,Hydration,"Check DOM, console errors and interaction availability after client boot."
+seo-web-performance,SPA routing,"Check crawlable links, unique paths, history navigation and correct status codes."
+seo-web-performance,Dynamic rendering,Review current guidance; prefer sustainable rendering rather than bot-only variants.
+seo-web-performance,Semantic landmarks,Inspect main/nav/header/footer and meaningful structure.
+seo-web-performance,Accessibility,"Check keyboard, labels, contrast and alt text; not a single SEO score."
+seo-structured-search,Schema.org,Shared vocabulary; choose types reflecting actual visible information.
+seo-structured-search,JSON-LD,Parse markup and validate schema/feature requirements independently.
+seo-structured-search,Microdata and RDFa,Inspect alternative markup formats; avoid conflicting duplicates.
+seo-structured-search,Organization,Represent real organization with consistent identity.
+seo-structured-search,LocalBusiness,Use truthful location and business details.
+seo-structured-search,Product and Offer,"Validate price, currency, availability and variant consistency."
+seo-structured-search,Review and AggregateRating,Use real eligible reviews and verify current feature rules.
+seo-structured-search,Article and NewsArticle,"Validate author, dates and images as applicable."
+seo-structured-search,BreadcrumbList,Match actual navigational hierarchy.
+seo-structured-search,VideoObject,"Verify video URL, thumbnail and relevant required properties."
+seo-structured-search,FAQPage and HowTo,Check current Google eligibility; schema vocabulary is not guaranteed rich result support.
+seo-structured-search,sameAs and @id,Link verified entity identities and stable identifiers.
+seo-structured-search,Rich Results Test,Check Google-supported features on actual URL/code; not ranking guarantee.
+seo-structured-search,Schema Markup Validator,Check vocabulary syntax separate from Google feature support.
+seo-link-intelligence,Backlink,"External link to target URL; verify source, target and date."
+seo-link-intelligence,Referring domain,Unique linking domain within a specific dataset; not exhaustive web count.
+seo-link-intelligence,Link equity,Concept of link-derived value; not directly measurable from vendor scores.
+seo-link-intelligence,Internal linking,Map useful contextual paths to relevant pages.
+seo-link-intelligence,Nofollow sponsored ugc,Qualify links according to actual relationship; review official guidance.
+seo-link-intelligence,Link intersect,Find relevant domains linking to competitors in comparable exports.
+seo-link-intelligence,Lost links,Verify removed links and legitimate recovery opportunities.
+seo-link-intelligence,Broken link building,"Suggest genuinely useful replacement to relevant publisher, no mass spam."
+seo-link-intelligence,Digital PR,"Earn coverage with real evidence, stories and outreach."
+seo-link-intelligence,Unlinked brand mentions,Verify real mention and appropriate optional link request.
+seo-link-intelligence,Anchor distribution,"Review source context and patterns, not arbitrary ratio targets."
+seo-link-intelligence,Link spam,"Flag paid manipulative links, schemes and unnatural patterns."
+seo-link-intelligence,PBN,Private blog network intended to manipulate links; reject.
+seo-link-intelligence,Disavow,Advanced exceptional remediation; verify official criteria and get approval.
+seo-link-intelligence,Expired domain abuse,Avoid repurposing domains primarily to manipulate search rankings.
+seo-link-intelligence,Site reputation abuse,Review third-party content exploiting host ranking signals.
+seo-link-intelligence,Cloaking and doorway abuse,Reject deceptive crawler/user differences and funnel pages.
+seo-local-global,NAP,Name address phone consistency; verify real business records.
+seo-local-global,Google Business Profile,"Verify access, categories, hours and eligibility; no fake listings."
+seo-local-global,Local citations,Check accurate listings in relevant legitimate directories.
+seo-local-global,Proximity relevance prominence,Google local ranking concepts; no exact weighting claims.
+seo-local-global,Service area business,Follow eligibility and address display guidance.
+seo-local-global,Local landing pages,Create unique useful location content with actual service evidence.
+seo-local-global,Review management,Authentic review collection and response; no incentives or manipulation.
+seo-local-global,Geotargeting,"Align language, region, currency and user expectations."
+seo-local-global,ccTLD subdomain subdirectory,Compare international architecture and implementation costs.
+seo-local-global,Translation vs localization,"Human review of meaning, region conventions and real offers."
+seo-local-global,Multilingual keyword research,Research actual local query patterns rather than translating lists literally.
+seo-commerce-search,Product variants,Choose stable crawlable variant architecture and accurate offer data.
+seo-commerce-search,Category pages,Match browsable assortment and category intent.
+seo-commerce-search,Product feed,Check merchant data consistency against live landing pages.
+seo-commerce-search,Merchant Center,Verify account diagnostics and eligible free listings separately from ads.
+seo-commerce-search,GTIN MPN SKU,Validate product identifiers with real catalog sources.
+seo-commerce-search,Availability and price,"Compare structured data, feeds and visible offer values."
+seo-commerce-search,Out of stock and discontinued,"Choose status, alternatives and redirect policy based on actual product lifecycle."
+seo-commerce-search,Programmatic SEO,Create templates only where unique real data satisfies distinct tasks.
+seo-commerce-search,Faceted landing pages,Index selected useful combinations only; control low-value permutations.
+seo-ai-search,GEO,Generative engine optimization; improve evidence-rich content and measure observed citations.
+seo-ai-search,AEO,Answer engine optimization; answer real questions clearly and accurately.
+seo-ai-search,AIO and AISO,Industry labels for AI search optimization; define scope rather than treat as Google ranking signals.
+seo-ai-search,AI Overviews,Google generative search feature; check current eligibility and performance reports.
+seo-ai-search,AI Mode,Google conversational search feature; track eligible data and observed results separately.
+seo-ai-search,Query fan-out,Related subqueries in AI retrieval; research user questions without inventing hidden queries.
+seo-ai-search,RAG,"Retrieval-augmented generation; understand source retrieval and grounding, not a ranking guarantee."
+seo-ai-search,LLMs,"Large language models; distinguish training, retrieval and displayed citations."
+seo-ai-search,LLM visibility,Track sampled mention and citation rate by engine/model/prompt/date/locale.
+seo-ai-search,Citation share,Define sampled cited responses and denominator; retain raw evidence.
+seo-ai-search,Prompt tracking,Repeat consistent prompt sets with declared sampling limits.
+seo-ai-search,ChatGPT Search,Review official crawler controls and observed cited URLs.
+seo-ai-search,Gemini and Copilot,Track actual outputs and official platform guidance separately.
+seo-ai-search,Perplexity,Observe source attribution and engine-specific crawler rules.
+seo-ai-search,GPTBot OAI-SearchBot,Check distinct official bot roles and user agent controls before modifying robots.
+seo-ai-search,Google-Extended,Review current product-specific control scope; not general Googlebot blocking.
+seo-ai-search,llms.txt,Community proposal; no established universal ranking requirement.
+seo-ai-search,Answer extractability,Editorial heuristic: concise answers with context and verifiable supporting detail.
+seo-ai-search,Voice search,Research natural spoken queries; do not promise voice assistant placement.
+seo-ai-search,AI referral traffic,Measure observable referrals with attribution caveats.
+seo-ai-search,Generative AI performance API,"Check Dec 9 2026 announcement, current parameters, property permissions and rollout before requests."
+seo-ai-search,Platform properties and property groups,Check supported Search Console property types and report availability.
+seo-media-app,ASO,Optimize store-specific listing metadata and conversion based on actual platform rules.
+seo-media-app,App title and subtitle,Verify store limits and natural relevant wording before editing.
+seo-media-app,App keyword field,Apple-specific metadata field; confirm current constraints and not apply to Google Play.
+seo-media-app,App screenshots and preview,Test truthful creative and conversion using available experiments.
+seo-media-app,App ratings and reviews,Analyze legitimate feedback; no review manipulation.
+seo-media-app,Store conversion rate,Calculate installs or acquisitions divided by defined visits for same cohort.
+seo-media-app,App localization,Research local terms and store listing relevance.
+seo-media-app,Deep links and app links,Test platform-specific routing and fallback behavior.
+seo-media-app,Image SEO,"Use relevant images, alt text, descriptive context and discoverable URLs."
+seo-media-app,Image sitemap,Check supported image metadata and accessible asset URLs.
+seo-media-app,Video SEO,"Ensure discoverable watch pages, playable media and accurate metadata."
+seo-media-app,Video sitemap,Validate video metadata and eligible URLs.
+seo-media-app,YouTube SEO,"Match audience query, title, thumbnail, transcript and retention analysis."
+seo-media-app,Discover,Review Google eligibility and actual Search Console data; no guarantee of distribution.
+seo-media-app,News SEO,"Review original journalism, dates, author identity and official news guidance."
+seo-media-app,Social search,Research native platform search language and content metrics without assuming Google ranking impact.
+seo-measurement,GSC clicks impressions CTR,Use platform definitions; CTR equals clicks divided by impressions with zero guard.
+seo-measurement,Average position,Use GSC aggregation rules; not fixed live rank.
+seo-measurement,GA4 users sessions events,Keep dimensions and metrics consistent with report scope.
+seo-measurement,Key events and conversions,Define business outcomes and verify tracking; do not equate all events to sales.
+seo-measurement,Organic attribution,"Record attribution model, window and limitations."
+seo-measurement,Search Console URL inspection,Compare index state and live test; they answer different questions.
+seo-measurement,Page indexing report,Segment exclusion reasons and inspect representative URLs.
+seo-measurement,Manual actions,Check authorized Search Console report; distinguish from algorithmic declines.
+seo-measurement,Security issues,Review verified reports and fix legitimate security causes.
+seo-measurement,CTR uplift,Compare comparable query/device/position groups; no causal claim without design.
+seo-measurement,SEO A/B testing,"Define matched URL groups, hypothesis, metrics, guardrails and test window."
+seo-measurement,ROI,Calculate (incremental return minus costs)/costs; label attribution assumptions.
+seo-measurement,Organic conversion rate,Use agreed conversion denominator and date scope.
+seo-measurement,Traffic forecasting,"Provide assumptions and scenarios, not promised growth."
+seo-measurement,Baseline and annotation,"Record date, scope, changes and known external events before testing."
+seo-measurement,Migration mapping,"Map old to new URLs, redirects, canonicals, internal links and post-launch verification."
+seo-measurement,SEO SLA and backlog,"Assign priority, evidence, owner, acceptance test and dependencies."
+seo-measurement,Client audit and proposal,"Define scope, access, deliverables, exclusions and measurable outcomes; no ranking guarantees."

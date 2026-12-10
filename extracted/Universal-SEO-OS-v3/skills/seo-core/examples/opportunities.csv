@@ -1,0 +1,3 @@
+keyword,demand,relevance,attainability,business_value,source
+example query,70,90,50,80,synthetic
+unknown query,,80,60,70,synthetic

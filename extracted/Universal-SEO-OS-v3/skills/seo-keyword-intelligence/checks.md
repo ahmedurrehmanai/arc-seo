@@ -1,0 +1,33 @@
+# Term-by-term checks
+
+- **Seed keywords:** Start from real offerings, audience language and existing queries.
+- **Short-tail keywords:** Broad query labels; inspect ambiguity and competition.
+- **Long-tail keywords:** Specific or less common queries; validate individual intent and demand where available.
+- **Primary keyword:** Representative query for page intent; no forced exact match repetition.
+- **Secondary keywords:** Supporting query variants and tasks, mapped without duplication.
+- **Branded and non-branded:** Split queries with brand aliases; report uncertain classifications separately.
+- **Informational intent:** User seeks knowledge; check current results and appropriate answer format.
+- **Navigational intent:** User seeks specific destination; identify the entity.
+- **Commercial investigation:** User compares choices; identify evaluation criteria and evidence.
+- **Transactional intent:** User wants to act; check conversion path and relevant offer.
+- **Local intent:** Geographically constrained task; inspect location-specific results.
+- **Mixed intent:** Multiple task types in results; record distribution and uncertainty.
+- **Search volume:** Estimated searches for specified source, location and period; missing is not zero.
+- **Keyword difficulty:** Provider-specific competitive estimate; preserve provider and date.
+- **CPC:** Paid ad cost per click; optional commercial proxy, not organic difficulty.
+- **Competition:** Distinguish paid competition from organic SERP competition.
+- **Search trend:** Time series; distinguish relative Google Trends interest from exact searches.
+- **Seasonality:** Compare like-for-like date periods and known events.
+- **Zero-volume keywords:** Provider estimate can be zero or missing; validate customer need independently.
+- **Keyword gap:** Relevant queries covered by competitors but not target; use comparable source.
+- **Content gap:** Unanswered audience tasks; validate usefulness before adding pages.
+- **Keyword clustering:** Group by shared intent and SERP overlap; verify borderline groups.
+- **Keyword mapping:** Assign primary URL or proposed page to each intent cluster.
+- **Keyword cannibalization:** Multiple URLs competing for same need; verify with query-page history, not duplicate keywords alone.
+- **Opportunity score:** Transparent internal weighted prioritization; disclose inputs and missing values.
+- **Traffic potential:** Scenario estimate based on query set and assumed CTR; not forecast fact.
+- **Autocomplete:** Collect permitted suggestions with date and locale; not search volume.
+- **People Also Ask:** Record actual related questions; no guarantee of appearance.
+- **Related searches:** Collect query expansions when observed.
+- **Search modifiers:** Capture audience qualifiers such as price, location, comparison and use case.
+- **Search operators:** Use site:, quotes and other supported search filters for discovery; site: is not index count.
