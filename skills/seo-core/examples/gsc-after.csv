@@ -1,0 +1,3 @@
+query,page,clicks,impressions,position
+example query,https://example.com/a,15,100,4
+example query,https://example.com/b,6,50,7

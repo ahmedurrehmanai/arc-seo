@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+seo-output/
+output/
+ci-install/
+.venv/

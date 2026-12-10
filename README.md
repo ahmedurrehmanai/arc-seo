@@ -1,10 +1,10 @@
-# Universal SEO OS for Claude Code
-Version 3.0 | 2026-12-10 | 53 installable skills, 14 executable CLI operations, 305 term-level checks
+# ARC SEO — Universal SEO OS for Claude Code
+Version 5.0 | 2026-12-10 | 64 installable skills, 24 executable CLI operations, 465 term-level checks, 12 optional subagents, 30 lessons
 
 Designed for any website, niche, locale or framework, plus standalone app-store optimization. It is a read-only research and implementation-assistance system by default, not a hosted SEO service or ranking guarantee. No proprietary paid SEO service required for its offline tools. Python 3.10+ and a functioning Claude Code installation are required. Online data sources may need network access, permissions, API quotas or paid provider access.
 
 ## Install on Windows (PowerShell)
-Extract this ZIP, open a terminal inside the extracted `Universal-SEO-OS-v3` folder, and run:
+Clone this repository or extract the complete package, open a terminal in the repository root, and run:
 
 ```powershell
 python install.py --dry-run
@@ -49,7 +49,7 @@ Examples contain synthetic data, not actual search metrics. JSON reports refuse 
 Official documentation references are in `skills/seo-core/references/sources.md`. Refresh them before policy-dependent work.
 
 ## Expanded semantic and terminology coverage
-Read `COURSE-COVERAGE.md` for the prior 12-module course mapping. `skills/seo-core/references/terminology.md` and `terminology.csv` include 305 named checks, grouped into 14 additional specialist skills. This is not an exhaustive inventory of every proprietary search system or every possible industry term.
+Read `COURSE-COVERAGE.md` for the prior 12-module course mapping. `skills/seo-core/references/terminology.md` and `terminology.csv` include 465 named checks, including the six V4 micro-level specialist skills and V5 additions. This is not an exhaustive inventory of every proprietary search system or every possible industry term.
 
 Run the new offline tools from the extracted folder:
 ```powershell
@@ -62,4 +62,40 @@ python skills/seo-core/scripts/test_advanced.py
 All examples are synthetic. Lexical analysis calculates TF-IDF, bigrams, cosine similarity and candidate gaps; it does not implement embeddings, NER, LSI or Google's ranking algorithms. Those terms are covered by specialist-assisted review, with optional authorized external tools when available. Opportunity scores use explicitly provided normalized 0–100 inputs; they do not invent demand. The Dec 9 Search Console AI API announcement is documented for runtime verification; a new live AI API adapter is not included.
 
 ## Upgrade without overwriting old skills
-If v1 is installed globally, first back up its skill folders outside the active skills directory. The installer refuses conflicts; alternatively use `python install.py --project C:\path\to\clean-project` and use the skills in that project (avoid duplicate user-scope skill names). Do not delete unrelated Claude skills. The installer and 16 local/mock tests were exercised; actual Claude Code runtime and authenticated live APIs were not tested.
+If an older version is installed globally, first back up its skill folders outside the active skills directory. The installer refuses conflicts; alternatively use `python install.py --project C:\path\to\clean-project` and use the skills in that project (avoid duplicate user-scope skill names). Do not delete unrelated Claude skills. The installer and 21 local/mock tests were exercised; actual Claude Code runtime and authenticated live APIs were not tested.
+
+
+## V4 advanced tools and subagents
+
+Install the optional specialist agents into the same scope as the skills:
+```powershell
+python install_agents.py --dry-run
+python install_agents.py
+```
+For project installation pass `--project` to both installers. Existing agent files are not overwritten. Start a new Claude Code session. `/seo-master` may delegate to installed `arc-*` agents using the Agent tool when available; otherwise use sequential skills. Actual agent execution has not been tested in Claude Code.
+
+```powershell
+python skills/seo-core/scripts/micro.py seed --input queries.csv --seeds "red shoes" --out output/seeds.json
+python skills/seo-core/scripts/micro.py anchors --input backlinks.csv --keywords "red shoes" --brands "Example Brand" --out output/anchors.json
+python skills/seo-core/scripts/micro.py bm25 --corpus skills/seo-core/examples/corpus --query "red shoes" --out output/bm25.json
+python skills/seo-core/scripts/micro.py graph --input output/crawl.json --out output/graph.json
+python skills/seo-core/scripts/micro.py drift --before baseline.json --after current.json --out output/drift.json
+python -m unittest discover -s skills/seo-core/scripts -p "test_*.py" -v
+```
+Queries CSV fields: query,source,locale,date; optional metrics preserved as supplied. Backlinks CSV fields: source_url,target_url,anchor,rel. Compare equivalent crawl scopes for drift. Outputs are diagnostic proxies, not search engine scores. The 450 entries include manual and data-dependent checks, not 450 independent automated tools. CI configuration is supplied but its GitHub-hosted run is not yet verified. No bundled live keyword/backlink provider, Chromium renderer, PDF/Excel report generator or plugin manifest in V4.
+
+## V5 — SEO Academy and evidence operations
+Start with [SEO-COURSE.md](SEO-COURSE.md), use `/seo-academy 01` for the first lesson after standalone installation, and maintain a copy of LEARNING-TRACKER.csv. The course is a practical curriculum, not a claim that every private ranking system is known.
+
+From repository root, run these synthetic examples:
+```powershell
+python skills/seo-core/scripts/workflow.py mapping --input skills/seo-core/examples/keyword-map.csv --out output/mapping.json
+python skills/seo-core/scripts/workflow.py sitemap --input skills/seo-core/examples/sitemap.csv --crawl skills/seo-core/examples/sitemap-crawl.json --out output/sitemap.json
+python skills/seo-core/scripts/workflow.py evidence --input skills/seo-core/examples/audit-example.csv --out output/evidence.json
+python skills/seo-core/scripts/workflow.py metrics --before skills/seo-core/examples/gsc.csv --after skills/seo-core/examples/gsc-after.csv --out output/metrics.json
+python skills/seo-core/scripts/workflow.py report --input skills/seo-core/examples/audit-example.csv --out output/report.html
+```
+
+Optional plugin manifest: from the repository root, run `claude --plugin-dir .` if supported by your installed Claude Code version. Try `/arc-seo:seo-academy 01`. Use plugin OR standalone installation to avoid duplicate skill names. Plugin runtime not tested in build environment; see official docs: https://code.claude.com/docs/en/plugins. Standalone installation still uses `python install.py`; it refuses conflicts by design. For safe V4 upgrade, back up installed ARC skill directories outside the active skills folder or use the optional plugin in a clean environment.
+
+V5 verification: 28 automated local/mock tests. Live authenticated APIs, browser rendering engine and actual Claude Code plugin execution remain unverified; no new direct API adapters are claimed. The HTML exporter is standalone; PDF can be printed by the user's browser.

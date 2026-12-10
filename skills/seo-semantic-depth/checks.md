@@ -1,0 +1,31 @@
+# Semantic retrieval, entity and content depth
+
+- **Query entity extraction:** Identify entities in observed queries; verify ambiguous names using sources.
+- **Entity type consistency:** Check that markup and visible text describe the same type and identity.
+- **Entity ID stability:** Use stable identifiers for the same entity; avoid merging unrelated entities.
+- **Entity linking:** Link to authoritative entity references where useful and accurate.
+- **Entity coverage gap:** Compare required attributes and questions across authoritative sources and target pages.
+- **Predicate extraction:** Record supported subject-relation-object statements with citations.
+- **Semantic role labeling:** Optional linguistic analysis of who did what to whom; validate language and model errors.
+- **Coreference resolution:** Check ambiguous pronouns and references; clarify content where needed.
+- **Discourse coherence:** Review heading transitions and logical argument flow.
+- **Distributional semantics:** Use corpus-based similarity as a research signal, not a ranking factor.
+- **Sparse retrieval:** Test lexical retrieval against known relevant documents.
+- **Dense retrieval:** Use optional embedding model with recorded version and human validation.
+- **Hybrid retrieval:** Compare lexical and dense retrieval using labeled queries, not Google predictions.
+- **Reciprocal rank fusion:** Combine independent retrieval rankings with documented constant for internal evaluation.
+- **Precision at k:** Measure relevant results divided by returned top-k slots using human labels.
+- **Recall at k:** Measure retrieved relevant items over known relevant corpus items; incomplete labels limit inference.
+- **NDCG:** Evaluate graded relevance against ideal order using explicit labels.
+- **BM25 length normalization:** Record k1 and b parameters and corpus statistics; no prescribed Google values.
+- **Stopword handling:** Test whether removing common words damages meaning in the target language.
+- **Tokenization:** Document tokenizer and language assumptions; preserve original text.
+- **Term saturation:** Explain diminishing BM25 term-frequency gains in internal retrieval only.
+- **Passage segmentation:** Split content by coherent sections and evaluate direct answer coverage.
+- **Query passage alignment:** Check each question against the best relevant passage and its source evidence.
+- **Answer completeness:** Review conditions, units, exceptions and scope rather than word count.
+- **Source diversity:** Identify independently verifiable sources; avoid treating copied articles as independent.
+- **Claim provenance:** Maintain source, date, excerpt reference and confidence per material claim.
+- **Contradiction detection:** Compare conflicting claims and resolve or disclose uncertainty.
+- **Content originality review:** Identify replicated templates and add verifiable original value; no AI-detector score as quality proof.
+- **Readability fit:** Evaluate target reader and language; no universal readability threshold.

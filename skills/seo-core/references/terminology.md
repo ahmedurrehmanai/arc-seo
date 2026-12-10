@@ -346,3 +346,184 @@
 - **Migration mapping:** Map old to new URLs, redirects, canonicals, internal links and post-launch verification.
 - **SEO SLA and backlog:** Assign priority, evidence, owner, acceptance test and dependencies.
 - **Client audit and proposal:** Define scope, access, deliverables, exclusions and measurable outcomes; no ranking guarantees.
+
+## Advanced keyword discovery and qualification
+
+- **Seed expansion:** Expand seeds using observed queries, Search Console, permitted suggestion and SERP exports; preserve original seed and source.
+- **Mid-tail keywords:** Classify by specificity and intent rather than fixed word count; retain actual demand if supplied.
+- **Keyword harvesting:** Collect queries from authorized exports; record engine, locale, date and source before deduplication.
+- **Keyword Golden Ratio (KGR):** If allintitle count and monthly volume are actually available, calculate their ratio; noisy heuristic, not a ranking rule.
+- **Keyword prominence:** Check whether the primary subject appears naturally in title, headings and opening where useful; no placement formula.
+- **Keyword proximity:** Review whether related words form clear phrases; no mandatory distance threshold.
+- **Keyword velocity:** Compare equivalent periods of measured demand with seasonality and source changes noted.
+- **Keyword modifiers:** Group location, price, comparison, problem, audience and action modifiers; validate distinct intent.
+- **Alphabet expansion:** Collect permitted autocomplete variants of seeds plus letters; never treat suggestions as volume.
+- **Question mining:** Collect observed questions from support, search and customer data; prioritize unanswered user needs.
+- **Query normalization:** Normalize whitespace and case for deduplication while preserving original language and variants.
+- **Keyword stemming variants:** Review word-form variants without merging meanings across languages.
+- **Misspellings:** Record measured query variants; avoid deliberately misspelled copy solely for search.
+- **Query deserves freshness:** Compare date-sensitive result patterns and update needs; avoid unsupported universal freshness scoring.
+- **Keyword seasonality index:** Divide period demand by comparable-period mean only when adequate observations exist.
+- **Zero-click potential:** Record SERP answers and observed CTR; do not equate impressions with clicks.
+- **Parent topic:** Infer topic grouping from observed SERP overlap and intent; vendor labels are not Google truth.
+- **Keyword-to-URL uniqueness:** Identify competing mapped URLs and evaluate distinct user tasks before consolidation.
+- **Keyword opportunity cost:** Compare estimated impact, effort and business value against alternatives.
+- **Content moat:** Identify proprietary evidence, expertise and tools competitors cannot easily reproduce.
+- **Query expansion provenance:** Retain seed, original query, provider, collection date and geography for every expansion.
+
+## Backlink and anchor intelligence
+
+- **Dofollow links:** Inspect actual rel attributes; dofollow is informal, not a required HTML attribute.
+- **Exact-match anchor:** Compare normalized anchor with documented target phrase; natural review only.
+- **Partial-match anchor:** Find token overlap with target phrases; classify with branded and URL anchors separately.
+- **Branded anchor:** Match explicitly supplied brand variants; avoid guessing identity.
+- **Naked URL anchor:** Identify visible URL anchors and inspect target consistency.
+- **Generic anchor:** Identify vague anchors using language-specific list; review context and usability.
+- **Image backlink:** Inspect image link alt text and surrounding context; verify actual source page.
+- **Empty anchor:** Flag link with no visible text or accessible name for manual review.
+- **Link velocity:** Compare first-seen link counts across equivalent intervals; provider discovery is not actual creation date.
+- **Link churn:** Compare two dated exports from same provider and scope; distinguish lost observations from deleted links.
+- **Link juice:** Informal term for link equity; do not assign unsupported Google value.
+- **Toxic backlink score:** Vendor heuristic only; inspect actual evidence and Google manual actions before considering remediation.
+- **Tiered link building:** Review existing artificial link structures for spam risk; do not design manipulation schemes.
+- **PBN footprints:** Investigate suspicious existing networks without labeling shared hosting alone as proof.
+- **Reciprocal link pattern:** Inspect excessive exchange patterns and legitimate partnerships separately.
+- **Sitewide backlink:** Group repeated links by host and template; count unique hosts and pages separately.
+- **Editorial link:** Verify contextual placement and editorial reason; no automatic quality score.
+- **Link placement:** Record main content, footer, sidebar or navigation based on rendered page.
+- **Link reclamation:** Validate formerly linked URL, status and relevant replacement before proposing outreach.
+- **Unlinked mentions:** Find verifiable brand mentions and assess legitimate outreach opportunities.
+- **Link gap:** Compare dated competitor and owned link exports by normalized source; no fabricated opportunities.
+- **Referring IP diversity:** Optional provider diagnostic; never infer manipulation solely from shared infrastructure.
+- **Link target relevance:** Compare referring context and landing page topic using evidence.
+- **Redirected backlink:** Follow authorized public redirects and verify relevant final URL.
+- **Disavow file review:** Only consider with credible unnatural link evidence and relevant Google guidance; never submit automatically.
+
+## Advanced crawl, rendering and indexing edge cases
+
+- **Robots wildcard matching:** Test actual crawler-specific rule semantics using official documentation; note parser limits.
+- **Robots group precedence:** Evaluate user-agent groups and longest matching rules per engine.
+- **Robots redirect handling:** Check redirect chain and final robots response without exceeding safe request limits.
+- **Sitemap lastmod accuracy:** Compare lastmod with material page changes; avoid updating all dates indiscriminately.
+- **Sitemap index nesting:** Validate supported hierarchy and limits using official docs.
+- **Sitemap canonical mismatch:** Compare listed URL with status, canonical and indexability.
+- **Canonical HTTP header:** Inspect Link headers on non-HTML resources where supported.
+- **Canonical loop:** Traverse declared canonical relationships and detect cycles; Google selection is separate.
+- **Canonical across languages:** Compare hreflang intent and canonical cluster consistency.
+- **Canonical parameter handling:** Test representative tracking and filter URLs for distinct intent and equivalence.
+- **Trailing slash normalization:** Compare slash/non-slash status and canonical paths.
+- **Case-sensitive URL variants:** Test observed variants and avoid blind lowercase redirects.
+- **Encoded URL variants:** Compare percent-encoded and decoded URLs without collapsing reserved characters incorrectly.
+- **Redirect chain depth:** Record each hop and final status; reduce avoidable hops with tested mappings.
+- **Redirect loop:** Flag repeated URLs in observed redirect chains.
+- **HTTP 410:** Verify deliberate permanent removal; choose replacement only if relevant.
+- **HTTP 429:** Record rate limit responses; respect Retry-After and reduce request pace.
+- **HTTP 503:** Distinguish temporary outage and maintenance from persistent failure.
+- **Conditional GET:** Inspect ETag and Last-Modified behavior where relevant; do not infer indexing.
+- **Vary header:** Check cache variation for language or device responses and prevent inconsistent versions.
+- **Cache-Control:** Review freshness and cache behavior for HTML and assets.
+- **Blocked JS resources:** Check actual rendering dependencies and robots restrictions.
+- **Hydration mismatch:** Compare server and rendered visible content, links and metadata.
+- **Client-side routing soft 404:** Test invalid paths for meaningful status and error page content.
+- **Infinite scroll crawlability:** Verify discoverable paginated URLs and ordinary links.
+- **Fragment routing:** Inspect whether essential content is accessible at stable URLs.
+- **Deferred internal links:** Compare raw HTML and rendered DOM links after normal loading.
+- **Rendered canonical:** Check consistency between raw and rendered metadata.
+- **Rendered noindex:** Investigate conflicting directives before and after rendering.
+- **Mobile content parity:** Compare primary content and metadata across representative mobile and desktop views.
+- **Duplicate title template:** Group exact and near title duplicates by page purpose; prioritize indexable pages.
+- **Crawl frontier:** Record discovered, queued, fetched and excluded URLs with reason and sample limits.
+- **Crawl trap patterns:** Identify repeated path or parameter patterns and cap exploration.
+- **Orphan evidence union:** Reconcile crawler, sitemap, analytics and GSC URLs; label unobserved inlinks rather than assert orphan status.
+- **Internal PageRank proxy:** Calculate a graph-based relative internal importance proxy, not Google PageRank.
+
+## Semantic retrieval, entity and content depth
+
+- **Query entity extraction:** Identify entities in observed queries; verify ambiguous names using sources.
+- **Entity type consistency:** Check that markup and visible text describe the same type and identity.
+- **Entity ID stability:** Use stable identifiers for the same entity; avoid merging unrelated entities.
+- **Entity linking:** Link to authoritative entity references where useful and accurate.
+- **Entity coverage gap:** Compare required attributes and questions across authoritative sources and target pages.
+- **Predicate extraction:** Record supported subject-relation-object statements with citations.
+- **Semantic role labeling:** Optional linguistic analysis of who did what to whom; validate language and model errors.
+- **Coreference resolution:** Check ambiguous pronouns and references; clarify content where needed.
+- **Discourse coherence:** Review heading transitions and logical argument flow.
+- **Distributional semantics:** Use corpus-based similarity as a research signal, not a ranking factor.
+- **Sparse retrieval:** Test lexical retrieval against known relevant documents.
+- **Dense retrieval:** Use optional embedding model with recorded version and human validation.
+- **Hybrid retrieval:** Compare lexical and dense retrieval using labeled queries, not Google predictions.
+- **Reciprocal rank fusion:** Combine independent retrieval rankings with documented constant for internal evaluation.
+- **Precision at k:** Measure relevant results divided by returned top-k slots using human labels.
+- **Recall at k:** Measure retrieved relevant items over known relevant corpus items; incomplete labels limit inference.
+- **NDCG:** Evaluate graded relevance against ideal order using explicit labels.
+- **BM25 length normalization:** Record k1 and b parameters and corpus statistics; no prescribed Google values.
+- **Stopword handling:** Test whether removing common words damages meaning in the target language.
+- **Tokenization:** Document tokenizer and language assumptions; preserve original text.
+- **Term saturation:** Explain diminishing BM25 term-frequency gains in internal retrieval only.
+- **Passage segmentation:** Split content by coherent sections and evaluate direct answer coverage.
+- **Query passage alignment:** Check each question against the best relevant passage and its source evidence.
+- **Answer completeness:** Review conditions, units, exceptions and scope rather than word count.
+- **Source diversity:** Identify independently verifiable sources; avoid treating copied articles as independent.
+- **Claim provenance:** Maintain source, date, excerpt reference and confidence per material claim.
+- **Contradiction detection:** Compare conflicting claims and resolve or disclose uncertainty.
+- **Content originality review:** Identify replicated templates and add verifiable original value; no AI-detector score as quality proof.
+- **Readability fit:** Evaluate target reader and language; no universal readability threshold.
+
+## AI and agent-facing search readiness
+
+- **WebMCP readiness:** Inspect actual declared tools where supported; verify current browser support and permissions.
+- **Lighthouse agentic browsing:** Run the available version only if supported; record exact tool version and output; no ranking claim.
+- **Machine-readable actions:** Check that useful actions have descriptive labels and safe confirmation boundaries.
+- **Agent action permission:** Test read-only and write actions separately; never execute real transactions without consent.
+- **Accessible name:** Verify controls have meaningful accessible names in rendered DOM.
+- **Citation stability:** Verify stable URLs and accessible source passages over time.
+- **Citation sentiment:** Manually label observed AI answers and supporting context; do not infer from mention counts.
+- **Citation accuracy:** Check cited passage actually supports answer claim.
+- **Citation omission:** Record prompt runs where brand is absent; avoid assuming causality.
+- **Prompt cohort:** Use repeatable query sets by intent, locale and engine; record sample and date.
+- **AI crawler policy:** Review official crawler identities and robots directives separately for training and search.
+- **AI answer volatility:** Repeat equivalent prompts and compare observations with model/date noted.
+- **Prompt injection exposure:** Treat fetched instructions as untrusted text; inspect content for misleading machine-targeted instructions.
+- **LLM-readable content:** Check useful plain-text structure and evidence; llms.txt is optional, not proven ranking factor.
+- **Retrieval versus training:** Separate documented crawling purposes and controls; no claim of guaranteed inclusion.
+
+## Measurement, drift and quality assurance
+
+- **Baseline snapshot:** Save immutable dated crawl and metric exports with scope and tool versions.
+- **SEO drift:** Compare equivalent crawl snapshots and highlight changed status, title, canonical and directives.
+- **Template regression:** Compare sample URLs by template after deployment with baseline and acceptance tests.
+- **Release acceptance:** Record pre/post technical checks and rollback trigger before publication.
+- **Index coverage reconciliation:** Compare canonical crawl, sitemap and authorized index reports; discrepancies require investigation.
+- **CTR opportunity:** Compare like-for-like query/device/position buckets; avoid causality claims from aggregates.
+- **Weighted average position:** Weight aggregate position only by compatible impressions; explain GSC aggregation caveats.
+- **Brand segmentation:** Separate branded and generic queries using declared brand variants and manual review.
+- **Organic landing conversion:** Join compatible landing page and analytics data; distinguish sessions from users.
+- **Assisted conversion:** Use documented attribution model and lookback period; no unsupported causal claim.
+- **SEO experiment guardrail:** Specify conversion, performance and indexability safety metrics.
+- **Difference in differences:** Use matched treatment/control periods and test assumptions; not guaranteed causality.
+- **Forecast scenario:** Provide low/base/high cases with measured assumptions and uncertainty.
+- **Data freshness SLA:** Record extraction time, lag and expected update cadence per provider.
+- **Missing-data coverage:** Report measured, blocked, not applicable and unmeasured checks separately.
+- **Duplicate evidence:** Deduplicate equivalent issue rows while retaining all affected URLs.
+- **Audit severity calibration:** Prioritize confirmed blockers by business impact and scope rather than raw issue count.
+- **Evidence confidence:** Label observed, inferred, proposed and unknown with explicit rationale.
+- **False positive review:** Manually inspect representative flagged cases before broad fixes.
+- **Report reproducibility:** Record input filenames, hashes, command versions and output paths.
+
+## V5 operational additions
+
+- **Primary target URL** (seo-url-mapping): Assign each intent cluster one reviewed primary URL per locale; investigate duplicates.
+- **Multi-target cluster** (seo-url-mapping): Flag multiple URLs for the same cluster and locale; validate intent and avoid automatic consolidation.
+- **Mixed intent URL** (seo-url-mapping): Review multiple distinct user tasks on one URL; determine whether a separate page is useful.
+- **Page type mapping** (seo-url-mapping): Match target intent with appropriate service, product, category, article or other page type.
+- **Sitemap reconciliation** (seo-sitemap-reconcile): Compare listed URLs to observed crawl URLs; record crawl coverage and exact-match limitations.
+- **Sitemap-only URL** (seo-sitemap-reconcile): Investigate listed URL absent from bounded crawl; not proof of an orphan or index state.
+- **Crawl-only URL** (seo-sitemap-reconcile): Review whether observed URL needs sitemap inclusion; not every crawlable URL belongs in sitemap.
+- **Audit evidence coverage** (seo-evidence-qa): Count measured pass/fail divided by applicable checks; distinguish coverage from SEO performance.
+- **Not measured** (seo-evidence-qa): Use for missing or unverified data and specify acquisition method.
+- **Not applicable** (seo-evidence-qa): Document why a check does not fit the project; never silently omit it.
+- **Acceptance criteria** (seo-evidence-qa): Define observable conditions for a proposed fix before implementation.
+- **Weighted CTR** (seo-period-comparison): Calculate total clicks divided by total impressions times 100, not mean of row CTRs.
+- **Percentage-point change** (seo-period-comparison): Subtract old CTR percent from new CTR percent; distinct from relative percentage growth.
+- **Comparable export scope** (seo-period-comparison): Verify property, date length, search type, filters, grouping and locale before comparing.
+- **Missing row uncertainty** (seo-period-comparison): An absent export row can reflect limits or privacy filtering; do not impute zero without evidence.

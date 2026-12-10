@@ -1,0 +1,27 @@
+# Backlink and anchor intelligence
+
+- **Dofollow links:** Inspect actual rel attributes; dofollow is informal, not a required HTML attribute.
+- **Exact-match anchor:** Compare normalized anchor with documented target phrase; natural review only.
+- **Partial-match anchor:** Find token overlap with target phrases; classify with branded and URL anchors separately.
+- **Branded anchor:** Match explicitly supplied brand variants; avoid guessing identity.
+- **Naked URL anchor:** Identify visible URL anchors and inspect target consistency.
+- **Generic anchor:** Identify vague anchors using language-specific list; review context and usability.
+- **Image backlink:** Inspect image link alt text and surrounding context; verify actual source page.
+- **Empty anchor:** Flag link with no visible text or accessible name for manual review.
+- **Link velocity:** Compare first-seen link counts across equivalent intervals; provider discovery is not actual creation date.
+- **Link churn:** Compare two dated exports from same provider and scope; distinguish lost observations from deleted links.
+- **Link juice:** Informal term for link equity; do not assign unsupported Google value.
+- **Toxic backlink score:** Vendor heuristic only; inspect actual evidence and Google manual actions before considering remediation.
+- **Tiered link building:** Review existing artificial link structures for spam risk; do not design manipulation schemes.
+- **PBN footprints:** Investigate suspicious existing networks without labeling shared hosting alone as proof.
+- **Reciprocal link pattern:** Inspect excessive exchange patterns and legitimate partnerships separately.
+- **Sitewide backlink:** Group repeated links by host and template; count unique hosts and pages separately.
+- **Editorial link:** Verify contextual placement and editorial reason; no automatic quality score.
+- **Link placement:** Record main content, footer, sidebar or navigation based on rendered page.
+- **Link reclamation:** Validate formerly linked URL, status and relevant replacement before proposing outreach.
+- **Unlinked mentions:** Find verifiable brand mentions and assess legitimate outreach opportunities.
+- **Link gap:** Compare dated competitor and owned link exports by normalized source; no fabricated opportunities.
+- **Referring IP diversity:** Optional provider diagnostic; never infer manipulation solely from shared infrastructure.
+- **Link target relevance:** Compare referring context and landing page topic using evidence.
+- **Redirected backlink:** Follow authorized public redirects and verify relevant final URL.
+- **Disavow file review:** Only consider with credible unnatural link evidence and relevant Google guidance; never submit automatically.

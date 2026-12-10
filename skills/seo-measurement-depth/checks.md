@@ -1,0 +1,22 @@
+# Measurement, drift and quality assurance
+
+- **Baseline snapshot:** Save immutable dated crawl and metric exports with scope and tool versions.
+- **SEO drift:** Compare equivalent crawl snapshots and highlight changed status, title, canonical and directives.
+- **Template regression:** Compare sample URLs by template after deployment with baseline and acceptance tests.
+- **Release acceptance:** Record pre/post technical checks and rollback trigger before publication.
+- **Index coverage reconciliation:** Compare canonical crawl, sitemap and authorized index reports; discrepancies require investigation.
+- **CTR opportunity:** Compare like-for-like query/device/position buckets; avoid causality claims from aggregates.
+- **Weighted average position:** Weight aggregate position only by compatible impressions; explain GSC aggregation caveats.
+- **Brand segmentation:** Separate branded and generic queries using declared brand variants and manual review.
+- **Organic landing conversion:** Join compatible landing page and analytics data; distinguish sessions from users.
+- **Assisted conversion:** Use documented attribution model and lookback period; no unsupported causal claim.
+- **SEO experiment guardrail:** Specify conversion, performance and indexability safety metrics.
+- **Difference in differences:** Use matched treatment/control periods and test assumptions; not guaranteed causality.
+- **Forecast scenario:** Provide low/base/high cases with measured assumptions and uncertainty.
+- **Data freshness SLA:** Record extraction time, lag and expected update cadence per provider.
+- **Missing-data coverage:** Report measured, blocked, not applicable and unmeasured checks separately.
+- **Duplicate evidence:** Deduplicate equivalent issue rows while retaining all affected URLs.
+- **Audit severity calibration:** Prioritize confirmed blockers by business impact and scope rather than raw issue count.
+- **Evidence confidence:** Label observed, inferred, proposed and unknown with explicit rationale.
+- **False positive review:** Manually inspect representative flagged cases before broad fixes.
+- **Report reproducibility:** Record input filenames, hashes, command versions and output paths.

@@ -1,26 +1,38 @@
-test_citations (__main__.Tests.test_citations) ... ok
-test_crawl_mock (__main__.Tests.test_crawl_mock) ... ok
-test_gsc (__main__.Tests.test_gsc) ... ok
-test_gsc_live_mock (__main__.Tests.test_gsc_live_mock) ... ok
-test_html (__main__.Tests.test_html) ... ok
-test_inspection_mock (__main__.Tests.test_inspection_mock) ... ok
-test_keywords (__main__.Tests.test_keywords) ... ok
-test_logs (__main__.Tests.test_logs) ... ok
-test_private_address (__main__.Tests.test_private_address) ... ok
-test_psi_mock (__main__.Tests.test_psi_mock) ... ok
-test_redirect_mock (__main__.Tests.test_redirect_mock) ... ok
-test_serp (__main__.Tests.test_serp) ... ok
+ARC SEO V5 verification
+28 local/mock unittest cases passed. Clean project installation: 64 skills and 12 agent files copied. All five workflow.py commands executed successfully on synthetic examples.
+Claude Code runtime, plugin loading, live APIs and browser rendering were not tested.
+
+test_backlinks (test_advanced.TestAdvanced.test_backlinks) ... ok
+test_diagnostics (test_advanced.TestAdvanced.test_diagnostics) ... ok
+test_lexical (test_advanced.TestAdvanced.test_lexical) ... ok
+test_opportunities (test_advanced.TestAdvanced.test_opportunities) ... ok
+test_anchor (test_micro.Tests.test_anchor) ... ok
+test_bm25 (test_micro.Tests.test_bm25) ... ok
+test_drift (test_micro.Tests.test_drift) ... ok
+test_graph (test_micro.Tests.test_graph) ... ok
+test_seed (test_micro.Tests.test_seed) ... ok
+test_citations (test_seo.Tests.test_citations) ... ok
+test_crawl_mock (test_seo.Tests.test_crawl_mock) ... ok
+test_gsc (test_seo.Tests.test_gsc) ... ok
+test_gsc_live_mock (test_seo.Tests.test_gsc_live_mock) ... ok
+test_html (test_seo.Tests.test_html) ... ok
+test_inspection_mock (test_seo.Tests.test_inspection_mock) ... ok
+test_keywords (test_seo.Tests.test_keywords) ... ok
+test_logs (test_seo.Tests.test_logs) ... ok
+test_private_address (test_seo.Tests.test_private_address) ... ok
+test_psi_mock (test_seo.Tests.test_psi_mock) ... ok
+test_redirect_mock (test_seo.Tests.test_redirect_mock) ... ok
+test_serp (test_seo.Tests.test_serp) ... ok
+test_evidence (test_workflow.Tests.test_evidence) ... ok
+test_invalid_metrics (test_workflow.Tests.test_invalid_metrics) ... ok
+test_map (test_workflow.Tests.test_map) ... ok
+test_map_locale (test_workflow.Tests.test_map_locale) ... ok
+test_metrics (test_workflow.Tests.test_metrics) ... ok
+test_report_escape (test_workflow.Tests.test_report_escape) ... ok
+test_sitemap (test_workflow.Tests.test_sitemap) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 4.342s
+Ran 28 tests in 3.934s
 
 OK
-test_backlinks (__main__.TestAdvanced.test_backlinks) ... ok
-test_diagnostics (__main__.TestAdvanced.test_diagnostics) ... ok
-test_lexical (__main__.TestAdvanced.test_lexical) ... ok
-test_opportunities (__main__.TestAdvanced.test_opportunities) ... ok
-
-----------------------------------------------------------------------
-Ran 4 tests in 0.005s
-
-OK
+/tmp/tmpyerlesag/r.html

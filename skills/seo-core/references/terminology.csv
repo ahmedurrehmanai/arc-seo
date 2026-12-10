@@ -304,3 +304,163 @@ seo-measurement,Baseline and annotation,"Record date, scope, changes and known e
 seo-measurement,Migration mapping,"Map old to new URLs, redirects, canonicals, internal links and post-launch verification."
 seo-measurement,SEO SLA and backlog,"Assign priority, evidence, owner, acceptance test and dependencies."
 seo-measurement,Client audit and proposal,"Define scope, access, deliverables, exclusions and measurable outcomes; no ranking guarantees."
+seo-keyword-micro,Seed expansion,"Expand seeds using observed queries, Search Console, permitted suggestion and SERP exports; preserve original seed and source."
+seo-keyword-micro,Mid-tail keywords,Classify by specificity and intent rather than fixed word count; retain actual demand if supplied.
+seo-keyword-micro,Keyword harvesting,"Collect queries from authorized exports; record engine, locale, date and source before deduplication."
+seo-keyword-micro,Keyword Golden Ratio (KGR),"If allintitle count and monthly volume are actually available, calculate their ratio; noisy heuristic, not a ranking rule."
+seo-keyword-micro,Keyword prominence,"Check whether the primary subject appears naturally in title, headings and opening where useful; no placement formula."
+seo-keyword-micro,Keyword proximity,Review whether related words form clear phrases; no mandatory distance threshold.
+seo-keyword-micro,Keyword velocity,Compare equivalent periods of measured demand with seasonality and source changes noted.
+seo-keyword-micro,Keyword modifiers,"Group location, price, comparison, problem, audience and action modifiers; validate distinct intent."
+seo-keyword-micro,Alphabet expansion,Collect permitted autocomplete variants of seeds plus letters; never treat suggestions as volume.
+seo-keyword-micro,Question mining,"Collect observed questions from support, search and customer data; prioritize unanswered user needs."
+seo-keyword-micro,Query normalization,Normalize whitespace and case for deduplication while preserving original language and variants.
+seo-keyword-micro,Keyword stemming variants,Review word-form variants without merging meanings across languages.
+seo-keyword-micro,Misspellings,Record measured query variants; avoid deliberately misspelled copy solely for search.
+seo-keyword-micro,Query deserves freshness,Compare date-sensitive result patterns and update needs; avoid unsupported universal freshness scoring.
+seo-keyword-micro,Keyword seasonality index,Divide period demand by comparable-period mean only when adequate observations exist.
+seo-keyword-micro,Zero-click potential,Record SERP answers and observed CTR; do not equate impressions with clicks.
+seo-keyword-micro,Parent topic,Infer topic grouping from observed SERP overlap and intent; vendor labels are not Google truth.
+seo-keyword-micro,Keyword-to-URL uniqueness,Identify competing mapped URLs and evaluate distinct user tasks before consolidation.
+seo-keyword-micro,Keyword opportunity cost,"Compare estimated impact, effort and business value against alternatives."
+seo-keyword-micro,Content moat,"Identify proprietary evidence, expertise and tools competitors cannot easily reproduce."
+seo-keyword-micro,Query expansion provenance,"Retain seed, original query, provider, collection date and geography for every expansion."
+seo-link-micro,Dofollow links,"Inspect actual rel attributes; dofollow is informal, not a required HTML attribute."
+seo-link-micro,Exact-match anchor,Compare normalized anchor with documented target phrase; natural review only.
+seo-link-micro,Partial-match anchor,Find token overlap with target phrases; classify with branded and URL anchors separately.
+seo-link-micro,Branded anchor,Match explicitly supplied brand variants; avoid guessing identity.
+seo-link-micro,Naked URL anchor,Identify visible URL anchors and inspect target consistency.
+seo-link-micro,Generic anchor,Identify vague anchors using language-specific list; review context and usability.
+seo-link-micro,Image backlink,Inspect image link alt text and surrounding context; verify actual source page.
+seo-link-micro,Empty anchor,Flag link with no visible text or accessible name for manual review.
+seo-link-micro,Link velocity,Compare first-seen link counts across equivalent intervals; provider discovery is not actual creation date.
+seo-link-micro,Link churn,Compare two dated exports from same provider and scope; distinguish lost observations from deleted links.
+seo-link-micro,Link juice,Informal term for link equity; do not assign unsupported Google value.
+seo-link-micro,Toxic backlink score,Vendor heuristic only; inspect actual evidence and Google manual actions before considering remediation.
+seo-link-micro,Tiered link building,Review existing artificial link structures for spam risk; do not design manipulation schemes.
+seo-link-micro,PBN footprints,Investigate suspicious existing networks without labeling shared hosting alone as proof.
+seo-link-micro,Reciprocal link pattern,Inspect excessive exchange patterns and legitimate partnerships separately.
+seo-link-micro,Sitewide backlink,Group repeated links by host and template; count unique hosts and pages separately.
+seo-link-micro,Editorial link,Verify contextual placement and editorial reason; no automatic quality score.
+seo-link-micro,Link placement,"Record main content, footer, sidebar or navigation based on rendered page."
+seo-link-micro,Link reclamation,"Validate formerly linked URL, status and relevant replacement before proposing outreach."
+seo-link-micro,Unlinked mentions,Find verifiable brand mentions and assess legitimate outreach opportunities.
+seo-link-micro,Link gap,Compare dated competitor and owned link exports by normalized source; no fabricated opportunities.
+seo-link-micro,Referring IP diversity,Optional provider diagnostic; never infer manipulation solely from shared infrastructure.
+seo-link-micro,Link target relevance,Compare referring context and landing page topic using evidence.
+seo-link-micro,Redirected backlink,Follow authorized public redirects and verify relevant final URL.
+seo-link-micro,Disavow file review,Only consider with credible unnatural link evidence and relevant Google guidance; never submit automatically.
+seo-crawl-edge,Robots wildcard matching,Test actual crawler-specific rule semantics using official documentation; note parser limits.
+seo-crawl-edge,Robots group precedence,Evaluate user-agent groups and longest matching rules per engine.
+seo-crawl-edge,Robots redirect handling,Check redirect chain and final robots response without exceeding safe request limits.
+seo-crawl-edge,Sitemap lastmod accuracy,Compare lastmod with material page changes; avoid updating all dates indiscriminately.
+seo-crawl-edge,Sitemap index nesting,Validate supported hierarchy and limits using official docs.
+seo-crawl-edge,Sitemap canonical mismatch,"Compare listed URL with status, canonical and indexability."
+seo-crawl-edge,Canonical HTTP header,Inspect Link headers on non-HTML resources where supported.
+seo-crawl-edge,Canonical loop,Traverse declared canonical relationships and detect cycles; Google selection is separate.
+seo-crawl-edge,Canonical across languages,Compare hreflang intent and canonical cluster consistency.
+seo-crawl-edge,Canonical parameter handling,Test representative tracking and filter URLs for distinct intent and equivalence.
+seo-crawl-edge,Trailing slash normalization,Compare slash/non-slash status and canonical paths.
+seo-crawl-edge,Case-sensitive URL variants,Test observed variants and avoid blind lowercase redirects.
+seo-crawl-edge,Encoded URL variants,Compare percent-encoded and decoded URLs without collapsing reserved characters incorrectly.
+seo-crawl-edge,Redirect chain depth,Record each hop and final status; reduce avoidable hops with tested mappings.
+seo-crawl-edge,Redirect loop,Flag repeated URLs in observed redirect chains.
+seo-crawl-edge,HTTP 410,Verify deliberate permanent removal; choose replacement only if relevant.
+seo-crawl-edge,HTTP 429,Record rate limit responses; respect Retry-After and reduce request pace.
+seo-crawl-edge,HTTP 503,Distinguish temporary outage and maintenance from persistent failure.
+seo-crawl-edge,Conditional GET,Inspect ETag and Last-Modified behavior where relevant; do not infer indexing.
+seo-crawl-edge,Vary header,Check cache variation for language or device responses and prevent inconsistent versions.
+seo-crawl-edge,Cache-Control,Review freshness and cache behavior for HTML and assets.
+seo-crawl-edge,Blocked JS resources,Check actual rendering dependencies and robots restrictions.
+seo-crawl-edge,Hydration mismatch,"Compare server and rendered visible content, links and metadata."
+seo-crawl-edge,Client-side routing soft 404,Test invalid paths for meaningful status and error page content.
+seo-crawl-edge,Infinite scroll crawlability,Verify discoverable paginated URLs and ordinary links.
+seo-crawl-edge,Fragment routing,Inspect whether essential content is accessible at stable URLs.
+seo-crawl-edge,Deferred internal links,Compare raw HTML and rendered DOM links after normal loading.
+seo-crawl-edge,Rendered canonical,Check consistency between raw and rendered metadata.
+seo-crawl-edge,Rendered noindex,Investigate conflicting directives before and after rendering.
+seo-crawl-edge,Mobile content parity,Compare primary content and metadata across representative mobile and desktop views.
+seo-crawl-edge,Duplicate title template,Group exact and near title duplicates by page purpose; prioritize indexable pages.
+seo-crawl-edge,Crawl frontier,"Record discovered, queued, fetched and excluded URLs with reason and sample limits."
+seo-crawl-edge,Crawl trap patterns,Identify repeated path or parameter patterns and cap exploration.
+seo-crawl-edge,Orphan evidence union,"Reconcile crawler, sitemap, analytics and GSC URLs; label unobserved inlinks rather than assert orphan status."
+seo-crawl-edge,Internal PageRank proxy,"Calculate a graph-based relative internal importance proxy, not Google PageRank."
+seo-semantic-depth,Query entity extraction,Identify entities in observed queries; verify ambiguous names using sources.
+seo-semantic-depth,Entity type consistency,Check that markup and visible text describe the same type and identity.
+seo-semantic-depth,Entity ID stability,Use stable identifiers for the same entity; avoid merging unrelated entities.
+seo-semantic-depth,Entity linking,Link to authoritative entity references where useful and accurate.
+seo-semantic-depth,Entity coverage gap,Compare required attributes and questions across authoritative sources and target pages.
+seo-semantic-depth,Predicate extraction,Record supported subject-relation-object statements with citations.
+seo-semantic-depth,Semantic role labeling,Optional linguistic analysis of who did what to whom; validate language and model errors.
+seo-semantic-depth,Coreference resolution,Check ambiguous pronouns and references; clarify content where needed.
+seo-semantic-depth,Discourse coherence,Review heading transitions and logical argument flow.
+seo-semantic-depth,Distributional semantics,"Use corpus-based similarity as a research signal, not a ranking factor."
+seo-semantic-depth,Sparse retrieval,Test lexical retrieval against known relevant documents.
+seo-semantic-depth,Dense retrieval,Use optional embedding model with recorded version and human validation.
+seo-semantic-depth,Hybrid retrieval,"Compare lexical and dense retrieval using labeled queries, not Google predictions."
+seo-semantic-depth,Reciprocal rank fusion,Combine independent retrieval rankings with documented constant for internal evaluation.
+seo-semantic-depth,Precision at k,Measure relevant results divided by returned top-k slots using human labels.
+seo-semantic-depth,Recall at k,Measure retrieved relevant items over known relevant corpus items; incomplete labels limit inference.
+seo-semantic-depth,NDCG,Evaluate graded relevance against ideal order using explicit labels.
+seo-semantic-depth,BM25 length normalization,Record k1 and b parameters and corpus statistics; no prescribed Google values.
+seo-semantic-depth,Stopword handling,Test whether removing common words damages meaning in the target language.
+seo-semantic-depth,Tokenization,Document tokenizer and language assumptions; preserve original text.
+seo-semantic-depth,Term saturation,Explain diminishing BM25 term-frequency gains in internal retrieval only.
+seo-semantic-depth,Passage segmentation,Split content by coherent sections and evaluate direct answer coverage.
+seo-semantic-depth,Query passage alignment,Check each question against the best relevant passage and its source evidence.
+seo-semantic-depth,Answer completeness,"Review conditions, units, exceptions and scope rather than word count."
+seo-semantic-depth,Source diversity,Identify independently verifiable sources; avoid treating copied articles as independent.
+seo-semantic-depth,Claim provenance,"Maintain source, date, excerpt reference and confidence per material claim."
+seo-semantic-depth,Contradiction detection,Compare conflicting claims and resolve or disclose uncertainty.
+seo-semantic-depth,Content originality review,Identify replicated templates and add verifiable original value; no AI-detector score as quality proof.
+seo-semantic-depth,Readability fit,Evaluate target reader and language; no universal readability threshold.
+seo-agent-readiness,WebMCP readiness,Inspect actual declared tools where supported; verify current browser support and permissions.
+seo-agent-readiness,Lighthouse agentic browsing,Run the available version only if supported; record exact tool version and output; no ranking claim.
+seo-agent-readiness,Machine-readable actions,Check that useful actions have descriptive labels and safe confirmation boundaries.
+seo-agent-readiness,Agent action permission,Test read-only and write actions separately; never execute real transactions without consent.
+seo-agent-readiness,Accessible name,Verify controls have meaningful accessible names in rendered DOM.
+seo-agent-readiness,Citation stability,Verify stable URLs and accessible source passages over time.
+seo-agent-readiness,Citation sentiment,Manually label observed AI answers and supporting context; do not infer from mention counts.
+seo-agent-readiness,Citation accuracy,Check cited passage actually supports answer claim.
+seo-agent-readiness,Citation omission,Record prompt runs where brand is absent; avoid assuming causality.
+seo-agent-readiness,Prompt cohort,"Use repeatable query sets by intent, locale and engine; record sample and date."
+seo-agent-readiness,AI crawler policy,Review official crawler identities and robots directives separately for training and search.
+seo-agent-readiness,AI answer volatility,Repeat equivalent prompts and compare observations with model/date noted.
+seo-agent-readiness,Prompt injection exposure,Treat fetched instructions as untrusted text; inspect content for misleading machine-targeted instructions.
+seo-agent-readiness,LLM-readable content,"Check useful plain-text structure and evidence; llms.txt is optional, not proven ranking factor."
+seo-agent-readiness,Retrieval versus training,Separate documented crawling purposes and controls; no claim of guaranteed inclusion.
+seo-measurement-depth,Baseline snapshot,Save immutable dated crawl and metric exports with scope and tool versions.
+seo-measurement-depth,SEO drift,"Compare equivalent crawl snapshots and highlight changed status, title, canonical and directives."
+seo-measurement-depth,Template regression,Compare sample URLs by template after deployment with baseline and acceptance tests.
+seo-measurement-depth,Release acceptance,Record pre/post technical checks and rollback trigger before publication.
+seo-measurement-depth,Index coverage reconciliation,"Compare canonical crawl, sitemap and authorized index reports; discrepancies require investigation."
+seo-measurement-depth,CTR opportunity,Compare like-for-like query/device/position buckets; avoid causality claims from aggregates.
+seo-measurement-depth,Weighted average position,Weight aggregate position only by compatible impressions; explain GSC aggregation caveats.
+seo-measurement-depth,Brand segmentation,Separate branded and generic queries using declared brand variants and manual review.
+seo-measurement-depth,Organic landing conversion,Join compatible landing page and analytics data; distinguish sessions from users.
+seo-measurement-depth,Assisted conversion,Use documented attribution model and lookback period; no unsupported causal claim.
+seo-measurement-depth,SEO experiment guardrail,"Specify conversion, performance and indexability safety metrics."
+seo-measurement-depth,Difference in differences,Use matched treatment/control periods and test assumptions; not guaranteed causality.
+seo-measurement-depth,Forecast scenario,Provide low/base/high cases with measured assumptions and uncertainty.
+seo-measurement-depth,Data freshness SLA,"Record extraction time, lag and expected update cadence per provider."
+seo-measurement-depth,Missing-data coverage,"Report measured, blocked, not applicable and unmeasured checks separately."
+seo-measurement-depth,Duplicate evidence,Deduplicate equivalent issue rows while retaining all affected URLs.
+seo-measurement-depth,Audit severity calibration,Prioritize confirmed blockers by business impact and scope rather than raw issue count.
+seo-measurement-depth,Evidence confidence,"Label observed, inferred, proposed and unknown with explicit rationale."
+seo-measurement-depth,False positive review,Manually inspect representative flagged cases before broad fixes.
+seo-measurement-depth,Report reproducibility,"Record input filenames, hashes, command versions and output paths."
+seo-url-mapping,Primary target URL,Assign each intent cluster one reviewed primary URL per locale; investigate duplicates.
+seo-url-mapping,Multi-target cluster,Flag multiple URLs for the same cluster and locale; validate intent and avoid automatic consolidation.
+seo-url-mapping,Mixed intent URL,Review multiple distinct user tasks on one URL; determine whether a separate page is useful.
+seo-url-mapping,Page type mapping,"Match target intent with appropriate service, product, category, article or other page type."
+seo-sitemap-reconcile,Sitemap reconciliation,Compare listed URLs to observed crawl URLs; record crawl coverage and exact-match limitations.
+seo-sitemap-reconcile,Sitemap-only URL,Investigate listed URL absent from bounded crawl; not proof of an orphan or index state.
+seo-sitemap-reconcile,Crawl-only URL,Review whether observed URL needs sitemap inclusion; not every crawlable URL belongs in sitemap.
+seo-evidence-qa,Audit evidence coverage,Count measured pass/fail divided by applicable checks; distinguish coverage from SEO performance.
+seo-evidence-qa,Not measured,Use for missing or unverified data and specify acquisition method.
+seo-evidence-qa,Not applicable,Document why a check does not fit the project; never silently omit it.
+seo-evidence-qa,Acceptance criteria,Define observable conditions for a proposed fix before implementation.
+seo-period-comparison,Weighted CTR,"Calculate total clicks divided by total impressions times 100, not mean of row CTRs."
+seo-period-comparison,Percentage-point change,Subtract old CTR percent from new CTR percent; distinct from relative percentage growth.
+seo-period-comparison,Comparable export scope,"Verify property, date length, search type, filters, grouping and locale before comparing."
+seo-period-comparison,Missing row uncertainty,An absent export row can reflect limits or privacy filtering; do not impute zero without evidence.

@@ -1,0 +1,554 @@
+[
+  {
+    "id": "01",
+    "title": "SEO foundations",
+    "level": "Beginner",
+    "skill": "seo-ranking",
+    "terms": "Organic vs paid, SERP, crawling, rendering, indexing, serving, ranking, relevance, freshness, PageRank, BERT, RankBrain, neural matching, spam systems",
+    "steps": [
+      "Open an actual SERP and distinguish organic, ads and features",
+      "Inspect source HTML of a public page",
+      "Explain discovery through links and sitemaps and differentiate indexability from ranking",
+      "Read Google ranking systems guide and classify historical vs current systems"
+    ],
+    "output": "Search engine lifecycle diagram and glossary",
+    "gate": "Explain each stage without confusing sitemap submission with indexation",
+    "mistake": "Claiming a fixed Google ranking formula or keyword-density target",
+    "file": "01-ranking.md"
+  },
+  {
+    "id": "02",
+    "title": "HTML, HTTP and browser fundamentals",
+    "level": "Beginner",
+    "skill": "seo-javascript",
+    "terms": "HTML head/body, title, meta, H1-H6, anchors, alt, semantic landmarks, CSS, JS, DOM, status codes, request/response, DNS, HTTPS",
+    "steps": [
+      "Create a small HTML page with title, H1, paragraph and descriptive anchor",
+      "Use DevTools Network and Elements to inspect response and rendered DOM",
+      "Compare View Source with DOM",
+      "Check status and canonical target"
+    ],
+    "output": "Annotated HTML and network evidence",
+    "gate": "Correctly identify head metadata and rendered content; demonstrate a working link",
+    "mistake": "Assuming JavaScript source equals visible rendered text",
+    "file": "02-javascript.md"
+  },
+  {
+    "id": "03",
+    "title": "Business discovery and goals",
+    "level": "Beginner",
+    "skill": "seo-discovery",
+    "terms": "Niche, ICP, persona, geography, locale, language, funnel, TAM, lead quality, conversion, revenue, search journeys",
+    "steps": [
+      "Document services/products and real customer questions",
+      "Choose target geography and languages",
+      "Identify conversion action and constraints",
+      "Separate website, local and app objectives",
+      "Write KPI baseline requirements"
+    ],
+    "output": "Project brief with target markets and conversion events",
+    "gate": "Each target page has a business purpose and target audience",
+    "mistake": "Choosing keywords before understanding business",
+    "file": "03-discovery.md"
+  },
+  {
+    "id": "04",
+    "title": "Measurement setup and baseline",
+    "level": "Beginner",
+    "skill": "seo-analytics",
+    "terms": "GSC, GA4, Bing Webmaster Tools, ownership verification, impressions, clicks, CTR, average position, sessions, events, consent, UTM, attribution",
+    "steps": [
+      "Verify authorized properties",
+      "Export comparable date ranges by page/query/device/country",
+      "Check GA4 event definitions and consent",
+      "Document existing traffic and conversion baseline",
+      "Separate paid and organic sources"
+    ],
+    "output": "Baseline CSV, tracking plan and evidence links",
+    "gate": "CTR reconciles with clicks/impressions; date and data scope explicit",
+    "mistake": "Treating Search Console clicks as GA4 sessions",
+    "file": "04-analytics.md"
+  },
+  {
+    "id": "05",
+    "title": "Seed keyword discovery",
+    "level": "Beginner",
+    "skill": "seo-keywords",
+    "terms": "Seed, root, head, mid-tail, long-tail, branded/nonbranded, modifiers, autocomplete, PAA, related searches, query variants",
+    "steps": [
+      "List core products/services/problems",
+      "Collect actual terms from customer questions, GSC and authorized tools",
+      "Expand each seed with modifiers and questions",
+      "Keep source/date/locale",
+      "Separate brainstormed candidates from observed queries"
+    ],
+    "output": "Raw keyword universe CSV",
+    "gate": "All observed terms have provenance; no invented volume",
+    "mistake": "Calling all generated phrases researched keywords",
+    "file": "05-keywords.md"
+  },
+  {
+    "id": "06",
+    "title": "Demand and keyword metrics",
+    "level": "Beginner",
+    "skill": "seo-keyword-intelligence",
+    "terms": "Volume, CPC, competition, KD, traffic potential, seasonality, trend, KGR, keyword proximity, prominence, velocity, zero volume",
+    "steps": [
+      "Import provider metrics with market/date",
+      "Normalize units without merging distinct markets",
+      "Inspect Trends as relative interest",
+      "Compare demand with business relevance and SERP feasibility",
+      "Keep missing values blank"
+    ],
+    "output": "Prioritized keyword opportunity sheet",
+    "gate": "Every numeric value has source, missing values visible; score formula documented",
+    "mistake": "Comparing KD from different vendors as identical",
+    "file": "06-keyword-intelligence.md"
+  },
+  {
+    "id": "07",
+    "title": "Intent and clustering",
+    "level": "Intermediate",
+    "skill": "seo-semantic",
+    "terms": "Informational, commercial, transactional, navigational, local, mixed intent, query fan-out, lexical clusters, SERP overlap",
+    "steps": [
+      "Review top results by locale/device",
+      "Label primary and secondary intent",
+      "Group by task and observed SERP overlap",
+      "Split mixed or different page types",
+      "Review clusters manually"
+    ],
+    "output": "Intent-cluster CSV",
+    "gate": "Each cluster has evidence and a coherent target page type",
+    "mistake": "Clustering by shared words alone",
+    "file": "07-semantic.md"
+  },
+  {
+    "id": "08",
+    "title": "SERP and competitor intelligence",
+    "level": "Intermediate",
+    "skill": "seo-competitors",
+    "terms": "Organic competitors, business competitors, SERP features, PAA, featured snippets, local pack, shopping, share of voice, content gaps, link gap",
+    "steps": [
+      "Identify actual ranking competitors for each priority cluster",
+      "Capture date, locale, device and URLs",
+      "Compare page type, content usefulness and sources",
+      "Identify unmet user needs",
+      "Compare authorized backlink exports"
+    ],
+    "output": "Competitor matrix and gap backlog",
+    "gate": "Each proposed gap has observed evidence and relevance",
+    "mistake": "Copying competing content or claiming ranking factors from correlations",
+    "file": "08-competitors.md"
+  },
+  {
+    "id": "09",
+    "title": "Keyword mapping and architecture",
+    "level": "Intermediate",
+    "skill": "seo-architecture",
+    "terms": "URL mapping, pillar, cluster, taxonomy, hierarchy, breadcrumbs, crawl depth, orphan pages, cannibalization, internal anchor text",
+    "steps": [
+      "Inventory URLs",
+      "Assign each cluster a primary existing or proposed URL",
+      "Flag duplicate assignments for review",
+      "Plan categories and navigation",
+      "Map contextual links and breadcrumbs",
+      "Check important pages discoverable"
+    ],
+    "output": "Keyword map and architecture plan",
+    "gate": "No unexplained duplicate target per locale/cluster; important pages linked",
+    "mistake": "Creating one page for every keyword variation",
+    "file": "09-architecture.md"
+  },
+  {
+    "id": "10",
+    "title": "Crawl and technical audit",
+    "level": "Intermediate",
+    "skill": "seo-technical",
+    "terms": "200, 301, 302, 307, 308, 404, 410, 429, 5xx, redirect chains/loops, soft 404, crawl budget, crawl traps, faceted URLs, robots directives",
+    "steps": [
+      "Set authorized crawl scope and rate",
+      "Run crawler",
+      "Compare response, canonical, meta robots and X-Robots-Tag",
+      "Identify errors and patterns",
+      "Check representative pages manually",
+      "Prioritize blockers with acceptance tests"
+    ],
+    "output": "Technical issue register",
+    "gate": "Every issue has URL, observed evidence, fix and retest",
+    "mistake": "Calling a robots-blocked page necessarily deindexed",
+    "file": "10-technical.md"
+  },
+  {
+    "id": "11",
+    "title": "Sitemaps and indexation",
+    "level": "Intermediate",
+    "skill": "seo-indexing",
+    "terms": "XML sitemap, sitemap index, lastmod, robots.txt, noindex, canonicalization, duplicate URL, URL Inspection, indexing reports, IndexNow",
+    "steps": [
+      "Export sitemap URLs",
+      "Compare with crawl inventory",
+      "Review canonical/noindex conflicts and non-200 URLs",
+      "Inspect representative URLs in authorized Search Console",
+      "Submit accurate sitemap after approval"
+    ],
+    "output": "Sitemap reconciliation and indexability report",
+    "gate": "No false index status inferred from HTTP alone",
+    "mistake": "Using robots.txt as a replacement for noindex",
+    "file": "11-indexing.md"
+  },
+  {
+    "id": "12",
+    "title": "JavaScript and framework SEO",
+    "level": "Intermediate",
+    "skill": "seo-javascript",
+    "terms": "CSR, SSR, SSG, ISR, hydration, SPA routes, rendering parity, lazy load, history API, server errors",
+    "steps": [
+      "Compare raw and rendered title, H1, canonical, links and main copy",
+      "Check mobile rendering and resource loading",
+      "Test directly loaded deep routes",
+      "Fix rendering or status discrepancies in staging",
+      "Recheck browser and Search Console"
+    ],
+    "output": "Rendering parity report and proposed patch",
+    "gate": "Key content available in appropriate render; no unexplained differences",
+    "mistake": "Assuming every SPA is unindexable",
+    "file": "12-javascript.md"
+  },
+  {
+    "id": "13",
+    "title": "Performance and accessibility",
+    "level": "Intermediate",
+    "skill": "seo-web-performance",
+    "terms": "LCP, INP, CLS, FCP, TTFB, TBT, CrUX, field/lab data, caching, CDN, font loading, image sizing, keyboard, contrast",
+    "steps": [
+      "Collect PageSpeed and available field evidence",
+      "Identify template-level bottlenecks",
+      "Optimize hero image, JS and layout dimensions",
+      "Check keyboard and labels",
+      "Compare same conditions after change"
+    ],
+    "output": "Performance and accessibility issue register",
+    "gate": "Record field vs lab separately and demonstrate retest",
+    "mistake": "Treating Lighthouse score as guaranteed ranking improvement",
+    "file": "13-web-performance.md"
+  },
+  {
+    "id": "14",
+    "title": "On-page SEO",
+    "level": "Intermediate",
+    "skill": "seo-onpage",
+    "terms": "Title link, meta description, H1, headings, slug, descriptive anchors, alt, content relevance, canonical, Open Graph",
+    "steps": [
+      "Select one intent and page type",
+      "Draft distinct title and description",
+      "Arrange descriptive headings and useful copy",
+      "Add natural internal links and image alternatives",
+      "Check rendered metadata and actual page readability"
+    ],
+    "output": "On-page brief and reviewed page",
+    "gate": "Page answers intent; title and H1 accurate; metadata visible in source/render",
+    "mistake": "Forcing every keyword into every heading",
+    "file": "14-onpage.md"
+  },
+  {
+    "id": "15",
+    "title": "Semantic SEO and NLP",
+    "level": "Intermediate",
+    "skill": "seo-semantic-depth",
+    "terms": "LSI/LSA, NLP, NER, entities, attributes, relations, co-occurrence, TF-IDF, BM25, embeddings, semantic distance, topical coverage",
+    "steps": [
+      "Build entity-attribute-question map",
+      "Collect permitted comparable texts",
+      "Run lexical/BM25 analysis",
+      "Manually assess candidate gaps",
+      "Use optional NER/embedding model only with provenance",
+      "Review ambiguity and factual claims"
+    ],
+    "output": "Semantic brief and entity map",
+    "gate": "Every proposed topic answers a genuine user need; no invented Google NLP score",
+    "mistake": "Treating LSI keywords or TF-IDF targets as ranking requirements",
+    "file": "15-semantic-depth.md"
+  },
+  {
+    "id": "16",
+    "title": "Content strategy and topical maps",
+    "level": "Intermediate",
+    "skill": "seo-content-strategy",
+    "terms": "Topic cluster, pillar page, content silo, information gain, editorial calendar, funnel, content gap, topical authority",
+    "steps": [
+      "Map user tasks to existing/new URLs",
+      "Prioritize useful gaps and first-hand evidence",
+      "Create briefs and internal links",
+      "Plan production capacity",
+      "Schedule updates"
+    ],
+    "output": "90-day content roadmap",
+    "gate": "Each brief has unique purpose, evidence plan, owner and KPI",
+    "mistake": "Mass publishing thin pages for every query",
+    "file": "16-content-strategy.md"
+  },
+  {
+    "id": "17",
+    "title": "AI content and editorial QA",
+    "level": "Intermediate",
+    "skill": "seo-ai-content",
+    "terms": "Research, citations, claim verification, originality, E-E-A-T, YMYL, author experience, content provenance, scaled content abuse, localization",
+    "steps": [
+      "Collect primary sources and expert input",
+      "Write claim-to-source table",
+      "Draft helpful original content",
+      "Check each factual claim and unsupported promises",
+      "Review language, attribution and disclosure as applicable",
+      "Get human approval before publishing"
+    ],
+    "output": "Content brief, draft, claim register and QA checklist",
+    "gate": "No unsupported factual claims or fake expertise; human review recorded",
+    "mistake": "AI detection score as quality guarantee or mass low-value publishing",
+    "file": "17-ai-content.md"
+  },
+  {
+    "id": "18",
+    "title": "Structured data and entities",
+    "level": "Advanced",
+    "skill": "seo-schema",
+    "terms": "Schema.org, JSON-LD, RDFa, Microdata, Organization, Person, LocalBusiness, Product, Offer, Article, BreadcrumbList, VideoObject, sameAs, rich results",
+    "steps": [
+      "Identify actual page type and applicable supported feature",
+      "Write truthful JSON-LD matching visible content",
+      "Validate syntax and required properties",
+      "Use official rich result test when applicable",
+      "Monitor Search Console enhancement reports"
+    ],
+    "output": "Schema patch and validation evidence",
+    "gate": "Markup matches reality and validation evidence recorded",
+    "mistake": "Adding fake ratings, hidden claims or guaranteed rich results",
+    "file": "18-schema.md"
+  },
+  {
+    "id": "19",
+    "title": "Content audit and consolidation",
+    "level": "Advanced",
+    "skill": "seo-content-audit",
+    "terms": "Duplicate content, near duplicates, content decay, thin content, pruning, refresh, merge, redirect, cannibalization",
+    "steps": [
+      "Join URL inventory with comparable GSC and conversion exports",
+      "Review page usefulness and search intent",
+      "Flag overlaps and declines",
+      "Choose keep/update/merge/redirect based on evidence",
+      "Retest after approved change"
+    ],
+    "output": "URL action inventory and migration mapping",
+    "gate": "No deletion solely due to low traffic; redirects preserve relevant destination",
+    "mistake": "Blind bulk deletion or redirecting all old pages to homepage",
+    "file": "19-content-audit.md"
+  },
+  {
+    "id": "20",
+    "title": "Backlink intelligence",
+    "level": "Advanced",
+    "skill": "seo-link-intelligence",
+    "terms": "Backlinks, referring domains, follow/nofollow, sponsored, UGC, exact/partial/branded/naked anchors, DA/DR, link equity, link velocity/churn, reclamation, disavow",
+    "steps": [
+      "Import authorized backlink exports",
+      "Deduplicate links and distinguish domains",
+      "Analyze anchors and lost links",
+      "Review context and relevance manually",
+      "Identify reclamation and earned link opportunities"
+    ],
+    "output": "Backlink profile and opportunity list",
+    "gate": "Source/date and coverage limits stated; no automatic toxicity judgment",
+    "mistake": "Treating DA/DR as Google metrics or disavowing by score alone",
+    "file": "20-link-intelligence.md"
+  },
+  {
+    "id": "21",
+    "title": "Digital PR and off-page",
+    "level": "Advanced",
+    "skill": "seo-offpage",
+    "terms": "Earned links, linkable assets, original research, outreach, citations, brand mentions, link spam, PBN, paid links",
+    "steps": [
+      "Develop useful asset backed by genuine evidence",
+      "Find relevant publications",
+      "Draft individual outreach",
+      "Check disclosure/link attributes for paid placements",
+      "Monitor earned mentions and referrals"
+    ],
+    "output": "Ethical outreach plan and asset brief",
+    "gate": "No link scheme, spam or fake review; consent for outreach",
+    "mistake": "Purchasing ranking links or tiered manipulation",
+    "file": "21-offpage.md"
+  },
+  {
+    "id": "22",
+    "title": "Local SEO",
+    "level": "Advanced",
+    "skill": "seo-local",
+    "terms": "Google Business Profile, NAP, local citations, service area, proximity, relevance, prominence, reviews, local pack, location pages",
+    "steps": [
+      "Verify business eligibility and accurate details",
+      "Review categories and hours",
+      "Audit consistent citations",
+      "Create genuinely useful location pages",
+      "Track calls and qualified local leads",
+      "Request honest reviews without incentives"
+    ],
+    "output": "Local SEO checklist and location-page brief",
+    "gate": "Real business details and unique location value; no fake listing",
+    "mistake": "Creating fake locations or keyword-stuffed business names",
+    "file": "22-local.md"
+  },
+  {
+    "id": "23",
+    "title": "International and multilingual SEO",
+    "level": "Advanced",
+    "skill": "seo-international",
+    "terms": "hreflang, x-default, ccTLD, subdomain, subdirectory, reciprocal alternates, local language intent, locale canonical",
+    "steps": [
+      "Choose market architecture",
+      "Research local vocabulary and intent",
+      "Map equivalent pages",
+      "Check language/region tags, reciprocal references and canonical alignment",
+      "Review translation and currency",
+      "Monitor per market"
+    ],
+    "output": "Locale URL map and hreflang audit",
+    "gate": "Equivalent pages mapped and tags verified; native review where needed",
+    "mistake": "Machine translating without checking local needs or canonicalizing every language to English",
+    "file": "23-international.md"
+  },
+  {
+    "id": "24",
+    "title": "Commerce and programmatic SEO",
+    "level": "Advanced",
+    "skill": "seo-commerce-search",
+    "terms": "Product, variant, category, facets, stock, offers, product feed, Merchant Center, pagination, programmatic templates, index bloat",
+    "steps": [
+      "Audit product/category journeys",
+      "Choose indexable facets based on demand and value",
+      "Check price/availability consistency",
+      "Design unique useful templates and sample pages",
+      "Validate feed and markup",
+      "Set release quality gates"
+    ],
+    "output": "Commerce/template audit and sample implementation plan",
+    "gate": "No fabricated product data or low-value mass pages; representative templates validated",
+    "mistake": "Indexing every filter combination or using inaccurate offers",
+    "file": "24-commerce-search.md"
+  },
+  {
+    "id": "25",
+    "title": "GEO, AEO and AI search",
+    "level": "Advanced",
+    "skill": "seo-ai-search",
+    "terms": "Generative engine optimization, answer engine optimization, AI Overviews, AI Mode, ChatGPT Search, Bing Copilot, RAG, citations, prompt testing, llms.txt",
+    "steps": [
+      "Check normal search eligibility and crawler policy",
+      "Publish clear sourced answers and original information",
+      "Record representative prompts with engine/date/locale",
+      "Measure mentions and citations from actual responses",
+      "Verify quoted facts and linked pages",
+      "Track repeat runs"
+    ],
+    "output": "AI visibility baseline and improvement plan",
+    "gate": "No invented citations, guaranteed placement or claimed llms.txt ranking requirement",
+    "mistake": "Treating GEO as a magic replacement for conventional SEO",
+    "file": "25-ai-search.md"
+  },
+  {
+    "id": "26",
+    "title": "Image, video, social and news SEO",
+    "level": "Advanced",
+    "skill": "seo-media-app",
+    "terms": "Image alt, filenames, image/video sitemaps, thumbnails, transcripts, chapters, watch pages, social search, News, Discover, policies",
+    "steps": [
+      "Inventory media and intended platform",
+      "Improve accessibility and descriptive metadata",
+      "Check indexable media URLs and eligible watch pages",
+      "Use relevant platform analytics",
+      "Review news/discover eligibility and editorial quality"
+    ],
+    "output": "Media optimization matrix",
+    "gate": "Accurate metadata and platform-specific measurement; no misleading thumbnails",
+    "mistake": "Applying website ranking claims to all social platforms",
+    "file": "26-media-app.md"
+  },
+  {
+    "id": "27",
+    "title": "App Store Optimization",
+    "level": "Advanced",
+    "skill": "seo-aso",
+    "terms": "ASO, app name, subtitle, description, keyword field, screenshots, ratings, localization, listing conversion, acquisition",
+    "steps": [
+      "Audit actual app listing by country/store",
+      "Research observed store queries and competitors",
+      "Draft compliant metadata and screenshots",
+      "Design store-native experiment",
+      "Measure impressions and installs",
+      "Review user feedback"
+    ],
+    "output": "App listing brief and experiment plan",
+    "gate": "Platform-specific limits checked; no fabricated keyword volume or reviews",
+    "mistake": "Using Google web SEO rules as Apple/Google Play ranking rules",
+    "file": "27-aso.md"
+  },
+  {
+    "id": "28",
+    "title": "Migration, recovery and log analysis",
+    "level": "Professional",
+    "skill": "seo-migration",
+    "terms": "URL inventory, redirect map, staging, rollback, DNS, canonical migration, log evidence, crawler verification, manual action, security issue, algorithm update",
+    "steps": [
+      "Export baseline and old URLs",
+      "Map one-to-one relevant destinations",
+      "Test staging and redirects",
+      "Check robots/canonical/sitemap post-release",
+      "Investigate drops by segment and timeline",
+      "Verify suspected bot identity",
+      "Plan rollback"
+    ],
+    "output": "Migration runbook and recovery checklist",
+    "gate": "All priority old URLs tested; no claim of algorithm penalty without evidence",
+    "mistake": "Launching without redirect map or equating traffic drop with penalty",
+    "file": "28-migration.md"
+  },
+  {
+    "id": "29",
+    "title": "Analytics, CRO and experimentation",
+    "level": "Professional",
+    "skill": "seo-conversion",
+    "terms": "CTR, conversions, CVR, revenue, ROI, cohort, attribution, A/B testing, seasonality, causal inference, confidence",
+    "steps": [
+      "Compare like-for-like periods and query/page segments",
+      "Validate events",
+      "Identify funnel friction",
+      "Define hypothesis and success metric",
+      "Plan controlled experiment where feasible",
+      "Record limitations"
+    ],
+    "output": "Experiment design and KPI dashboard",
+    "gate": "Formula denominators and comparison scope explicit; no causal claim from simple correlation",
+    "mistake": "Changing multiple variables then claiming exact ranking effect",
+    "file": "29-conversion.md"
+  },
+  {
+    "id": "30",
+    "title": "SEO operations and capstone",
+    "level": "Professional",
+    "skill": "seo-master",
+    "terms": "Prioritization, P0-P3, impact/effort, acceptance test, evidence gate, QA, release, drift, reporting, stakeholder communication",
+    "steps": [
+      "Run discovery and baseline",
+      "Research and map priority clusters",
+      "Crawl and audit",
+      "Create content and technical backlog",
+      "Implement only approved staging changes",
+      "Retest and deliver 30/60/90-day roadmap",
+      "Compare subsequent baselines"
+    ],
+    "output": "Complete portfolio-ready SEO project",
+    "gate": "All applicable gates have evidence; missing and N/A checks documented; no false claims",
+    "mistake": "Reporting work as completed before testing",
+    "file": "30-master.md"
+  }
+]

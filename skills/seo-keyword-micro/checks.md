@@ -1,0 +1,23 @@
+# Advanced keyword discovery and qualification
+
+- **Seed expansion:** Expand seeds using observed queries, Search Console, permitted suggestion and SERP exports; preserve original seed and source.
+- **Mid-tail keywords:** Classify by specificity and intent rather than fixed word count; retain actual demand if supplied.
+- **Keyword harvesting:** Collect queries from authorized exports; record engine, locale, date and source before deduplication.
+- **Keyword Golden Ratio (KGR):** If allintitle count and monthly volume are actually available, calculate their ratio; noisy heuristic, not a ranking rule.
+- **Keyword prominence:** Check whether the primary subject appears naturally in title, headings and opening where useful; no placement formula.
+- **Keyword proximity:** Review whether related words form clear phrases; no mandatory distance threshold.
+- **Keyword velocity:** Compare equivalent periods of measured demand with seasonality and source changes noted.
+- **Keyword modifiers:** Group location, price, comparison, problem, audience and action modifiers; validate distinct intent.
+- **Alphabet expansion:** Collect permitted autocomplete variants of seeds plus letters; never treat suggestions as volume.
+- **Question mining:** Collect observed questions from support, search and customer data; prioritize unanswered user needs.
+- **Query normalization:** Normalize whitespace and case for deduplication while preserving original language and variants.
+- **Keyword stemming variants:** Review word-form variants without merging meanings across languages.
+- **Misspellings:** Record measured query variants; avoid deliberately misspelled copy solely for search.
+- **Query deserves freshness:** Compare date-sensitive result patterns and update needs; avoid unsupported universal freshness scoring.
+- **Keyword seasonality index:** Divide period demand by comparable-period mean only when adequate observations exist.
+- **Zero-click potential:** Record SERP answers and observed CTR; do not equate impressions with clicks.
+- **Parent topic:** Infer topic grouping from observed SERP overlap and intent; vendor labels are not Google truth.
+- **Keyword-to-URL uniqueness:** Identify competing mapped URLs and evaluate distinct user tasks before consolidation.
+- **Keyword opportunity cost:** Compare estimated impact, effort and business value against alternatives.
+- **Content moat:** Identify proprietary evidence, expertise and tools competitors cannot easily reproduce.
+- **Query expansion provenance:** Retain seed, original query, provider, collection date and geography for every expansion.

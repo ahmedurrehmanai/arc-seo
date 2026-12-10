@@ -1,0 +1,37 @@
+# Advanced crawl, rendering and indexing edge cases
+
+- **Robots wildcard matching:** Test actual crawler-specific rule semantics using official documentation; note parser limits.
+- **Robots group precedence:** Evaluate user-agent groups and longest matching rules per engine.
+- **Robots redirect handling:** Check redirect chain and final robots response without exceeding safe request limits.
+- **Sitemap lastmod accuracy:** Compare lastmod with material page changes; avoid updating all dates indiscriminately.
+- **Sitemap index nesting:** Validate supported hierarchy and limits using official docs.
+- **Sitemap canonical mismatch:** Compare listed URL with status, canonical and indexability.
+- **Canonical HTTP header:** Inspect Link headers on non-HTML resources where supported.
+- **Canonical loop:** Traverse declared canonical relationships and detect cycles; Google selection is separate.
+- **Canonical across languages:** Compare hreflang intent and canonical cluster consistency.
+- **Canonical parameter handling:** Test representative tracking and filter URLs for distinct intent and equivalence.
+- **Trailing slash normalization:** Compare slash/non-slash status and canonical paths.
+- **Case-sensitive URL variants:** Test observed variants and avoid blind lowercase redirects.
+- **Encoded URL variants:** Compare percent-encoded and decoded URLs without collapsing reserved characters incorrectly.
+- **Redirect chain depth:** Record each hop and final status; reduce avoidable hops with tested mappings.
+- **Redirect loop:** Flag repeated URLs in observed redirect chains.
+- **HTTP 410:** Verify deliberate permanent removal; choose replacement only if relevant.
+- **HTTP 429:** Record rate limit responses; respect Retry-After and reduce request pace.
+- **HTTP 503:** Distinguish temporary outage and maintenance from persistent failure.
+- **Conditional GET:** Inspect ETag and Last-Modified behavior where relevant; do not infer indexing.
+- **Vary header:** Check cache variation for language or device responses and prevent inconsistent versions.
+- **Cache-Control:** Review freshness and cache behavior for HTML and assets.
+- **Blocked JS resources:** Check actual rendering dependencies and robots restrictions.
+- **Hydration mismatch:** Compare server and rendered visible content, links and metadata.
+- **Client-side routing soft 404:** Test invalid paths for meaningful status and error page content.
+- **Infinite scroll crawlability:** Verify discoverable paginated URLs and ordinary links.
+- **Fragment routing:** Inspect whether essential content is accessible at stable URLs.
+- **Deferred internal links:** Compare raw HTML and rendered DOM links after normal loading.
+- **Rendered canonical:** Check consistency between raw and rendered metadata.
+- **Rendered noindex:** Investigate conflicting directives before and after rendering.
+- **Mobile content parity:** Compare primary content and metadata across representative mobile and desktop views.
+- **Duplicate title template:** Group exact and near title duplicates by page purpose; prioritize indexable pages.
+- **Crawl frontier:** Record discovered, queued, fetched and excluded URLs with reason and sample limits.
+- **Crawl trap patterns:** Identify repeated path or parameter patterns and cap exploration.
+- **Orphan evidence union:** Reconcile crawler, sitemap, analytics and GSC URLs; label unobserved inlinks rather than assert orphan status.
+- **Internal PageRank proxy:** Calculate a graph-based relative internal importance proxy, not Google PageRank.

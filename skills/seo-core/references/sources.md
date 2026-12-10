@@ -27,3 +27,12 @@ Do not claim these references establish a specific feature without checking the 
 - Documentation updates: https://developers.google.com/search/updates
 - LSI background (secondary): https://www.searchenginejournal.com/latent-semantic-indexing-wont-help-seo/240705/
 Registry is a curated operational taxonomy, not an exhaustive Google internal glossary. Third-party and historical terms are not official ranking factors. Verify specific policies and feature availability at execution.
+
+- Claude Code subagents: https://code.claude.com/docs/en/sub-agents
+
+## V5 current reference checks
+- https://code.claude.com/docs/en/plugins
+- https://code.claude.com/docs/en/skills
+- https://web.dev/articles/vitals
+- https://developer.apple.com/app-store/product-page/
+- https://developers.google.com/search/docs/fundamentals/how-search-works

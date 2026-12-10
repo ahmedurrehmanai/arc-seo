@@ -1,4 +1,4 @@
-# All 53 skills
+# All 64 skills
 
 | Command | Purpose |
 |---|---|
@@ -55,3 +55,19 @@
 | `/seo-technical` | Technical SEO audit: HTTP, crawl, indexing, canonical, robots, sitemap. Use for technical seo audit: http, crawl, indexing, canonical, robots, sitemap tasks. |
 | `/seo-video` | Video SEO and YouTube discovery. Use for video seo and youtube discovery tasks. |
 | `/seo-web-performance` | Developer SEO and performance diagnostics. Use for LCP, INP, CLS, FID, TTFB. |
+| `/seo-keyword-micro` | Advanced keyword discovery and qualification |
+| `/seo-link-micro` | Backlink and anchor intelligence |
+| `/seo-crawl-edge` | Advanced crawl, rendering and indexing edge cases |
+| `/seo-semantic-depth` | Semantic retrieval, entity and content depth |
+| `/seo-agent-readiness` | AI and agent-facing search readiness |
+| `/seo-measurement-depth` | Measurement, drift and quality assurance |
+
+## V5 additions
+
+| Command | Purpose |
+|---|---|
+| `/seo-academy` | Teach SEO from beginner to professional using 30 evidence-based lessons. |
+| `/seo-url-mapping` | Validate keyword clusters, search intent and target URL mapping. |
+| `/seo-sitemap-reconcile` | Compare supplied sitemap URLs with a bounded crawl inventory. |
+| `/seo-evidence-qa` | Validate audit register completion and produce safe offline HTML report. |
+| `/seo-period-comparison` | Compare comparable Search Console page/query exports and calculate weighted CTR changes. |

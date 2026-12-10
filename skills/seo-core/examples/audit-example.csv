@@ -1,0 +1,3 @@
+skill,term,status,evidence,next_action,priority,owner
+seo-indexing,Canonical,not measured,,Inspect live URL,P1,SEO
+seo-aso,App listing,not applicable,Synthetic website has no app,,,
